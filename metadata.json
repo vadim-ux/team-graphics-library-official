@@ -14,7 +14,7 @@
   ],
   "assets": [
     {
-      "id": "diagrams-connect-protect-encrypt-cilium-ebpf-tetragon",
+      "id": "rkyxdenx",
       "name": "connect-protect-encrypt-cilium-ebpf-tetragon",
       "tags": [
         "diagrams",
@@ -36,7 +36,7 @@
       "visibility": "public"
     },
     {
-      "id": "ebees-ebee-f1-pilot",
+      "id": "fhksqzyg",
       "name": "ebee-f1-pilot",
       "tags": [
         "ebees",
@@ -55,7 +55,7 @@
       "visibility": "public"
     },
     {
-      "id": "ebees-ebee-geek",
+      "id": "ucb5ev4k",
       "name": "ebee-geek",
       "tags": [
         "ebees",
@@ -73,7 +73,7 @@
       "visibility": "public"
     },
     {
-      "id": "ebees-ebee-hero-wb",
+      "id": "bpwd65fi",
       "name": "ebee-hero-wb",
       "tags": [
         "ebees",
@@ -92,7 +92,7 @@
       "visibility": "public"
     },
     {
-      "id": "ebees-ebee-turing",
+      "id": "olh60uon",
       "name": "ebee-turing",
       "tags": [
         "ebees",
@@ -111,7 +111,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-accept-green-circle",
+      "id": "gcx22nak",
       "name": "accept-green-circle",
       "tags": [
         "icons",
@@ -127,7 +127,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-array-of-cubs-blue",
+      "id": "s521gkhv",
       "name": "array-of-cubs-blue",
       "tags": [
         "icons",
@@ -145,7 +145,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-array-of-cubs-gray",
+      "id": "dsxmc7di",
       "name": "array-of-cubs-gray",
       "tags": [
         "icons",
@@ -163,7 +163,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-array-of-cubs-in-circle-blue",
+      "id": "zy0massp",
       "name": "array-of-cubs-in-circle-blue",
       "tags": [
         "icons",
@@ -182,7 +182,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-array-of-cubs-in-circle-blue-center",
+      "id": "7jfuqysc",
       "name": "array-of-cubs-in-circle-blue-center",
       "tags": [
         "icons",
@@ -201,7 +201,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-array-of-cubs-in-circle-gray",
+      "id": "1w4ox619",
       "name": "array-of-cubs-in-circle-gray",
       "tags": [
         "icons",
@@ -220,7 +220,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-bare-metal",
+      "id": "tsw6jrj6",
       "name": "bare-metal",
       "tags": [
         "icons",
@@ -237,7 +237,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-bare-metal-dark-back-mono",
+      "id": "z6szyrmp",
       "name": "bare-metal-dark-back-mono",
       "tags": [
         "icons",
@@ -257,7 +257,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-bare-metal-k8s-color-mono",
+      "id": "0ve2gyb2",
       "name": "bare-metal-k8s-color-mono",
       "tags": [
         "icons",
@@ -277,7 +277,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-bare-metal-mono",
+      "id": "5pu9cf5v",
       "name": "bare-metal-mono",
       "tags": [
         "icons",
@@ -295,7 +295,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-basic-gear-gold",
+      "id": "u83tb6tt",
       "name": "basic-gear-gold",
       "tags": [
         "icons",
@@ -313,7 +313,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-basic-gear-mono-black",
+      "id": "dtulppik",
       "name": "basic-gear-mono-black",
       "tags": [
         "icons",
@@ -331,7 +331,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-basic-gear-mono-white",
+      "id": "unalecru",
       "name": "basic-gear-mono-white",
       "tags": [
         "icons",
@@ -349,7 +349,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-cilium-policy-doc-generic",
+      "id": "9rwld593",
       "name": "cilium-policy-doc-generic",
       "tags": [
         "icons",
@@ -369,7 +369,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-cloud-generic-gray",
+      "id": "e6xe9gn5",
       "name": "cloud-generic-gray",
       "tags": [
         "icons",
@@ -387,7 +387,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-cloud-on-premise-icon",
+      "id": "g02sqrgo",
       "name": "cloud-on-premise-icon",
       "tags": [
         "cloud",
@@ -404,7 +404,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-cloud-on-premise-wordmark",
+      "id": "qvzyanxy",
       "name": "cloud-on-premise-wordmark",
       "tags": [
         "cloud",
@@ -421,7 +421,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-cloud-workloads-icon",
+      "id": "qbij0bdj",
       "name": "cloud-workloads-icon",
       "tags": [
         "cloud",
@@ -439,7 +439,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-cloud-workloads-wordmark",
+      "id": "hefigdn7",
       "name": "cloud-workloads-wordmark",
       "tags": [
         "cloud",
@@ -457,7 +457,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-cluster-abstract",
+      "id": "jfgbql1z",
       "name": "cluster-abstract",
       "tags": [
         "icons",
@@ -475,7 +475,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-cluster-key-keychain",
+      "id": "lm3b6loe",
       "name": "cluster-key-keychain",
       "tags": [
         "icons",
@@ -494,7 +494,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-cluster-node-internet",
+      "id": "gsazwt04",
       "name": "cluster-node-internet",
       "tags": [
         "icons",
@@ -513,7 +513,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-cluster-scaling",
+      "id": "ffg5nmne",
       "name": "cluster-scaling",
       "tags": [
         "icons",
@@ -531,7 +531,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-connect-gold",
+      "id": "cq41kvyq",
       "name": "connect-gold",
       "tags": [
         "icons",
@@ -549,7 +549,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-connect-gold-full",
+      "id": "x3vs1eny",
       "name": "connect-gold-full",
       "tags": [
         "icons",
@@ -567,7 +567,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-connections-ui",
+      "id": "jrkhtyxo",
       "name": "connections-ui",
       "tags": [
         "icons",
@@ -587,7 +587,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-connections-ui-clear-blue",
+      "id": "ecmz3xaz",
       "name": "connections-ui-clear-blue",
       "tags": [
         "icons",
@@ -609,7 +609,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-connections-ui-mono",
+      "id": "hkvs74us",
       "name": "connections-ui-mono",
       "tags": [
         "icons",
@@ -630,7 +630,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-container",
+      "id": "s8en3zpq",
       "name": "container",
       "tags": [
         "icons",
@@ -646,7 +646,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-container-dark-back-mono",
+      "id": "xw7yvfev",
       "name": "container-dark-back-mono",
       "tags": [
         "icons",
@@ -665,7 +665,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-container-k8s-color-mono",
+      "id": "vgy3zuwt",
       "name": "container-k8s-color-mono",
       "tags": [
         "icons",
@@ -684,7 +684,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-container-mono",
+      "id": "wde7nkg3",
       "name": "container-mono",
       "tags": [
         "icons",
@@ -701,7 +701,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-data-access-server-blue",
+      "id": "8kh9yia9",
       "name": "data-access-server-blue",
       "tags": [
         "icons",
@@ -721,7 +721,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-data-access-server-gold",
+      "id": "siqn0j7s",
       "name": "data-access-server-gold",
       "tags": [
         "icons",
@@ -741,7 +741,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-ecosystem-diversity-abstract-color",
+      "id": "tyyg8o3e",
       "name": "ecosystem-diversity-abstract-color",
       "tags": [
         "icons",
@@ -761,7 +761,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-ecosystem-diversity-abstract-gray",
+      "id": "6feukdvp",
       "name": "ecosystem-diversity-abstract-gray",
       "tags": [
         "icons",
@@ -781,7 +781,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-encrypt-gold",
+      "id": "6ogpvv97",
       "name": "encrypt-gold",
       "tags": [
         "icons",
@@ -799,7 +799,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-encrypt-gold-full",
+      "id": "e5w9iv5c",
       "name": "encrypt-gold-full",
       "tags": [
         "icons",
@@ -818,7 +818,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-eth",
+      "id": "2gfejxqt",
       "name": "eth",
       "tags": [
         "icons",
@@ -837,7 +837,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-eth0",
+      "id": "225it5gb",
       "name": "eth0",
       "tags": [
         "icons",
@@ -856,7 +856,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-file-access-blue",
+      "id": "213w7k7v",
       "name": "file-access-blue",
       "tags": [
         "icons",
@@ -877,7 +877,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-file-access-gold",
+      "id": "s82fnu08",
       "name": "file-access-gold",
       "tags": [
         "icons",
@@ -898,7 +898,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-fingerprint-gray",
+      "id": "b0k5k6e1",
       "name": "fingerprint-gray",
       "tags": [
         "icons",
@@ -916,7 +916,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-firewall",
+      "id": "m5c0sxrh",
       "name": "firewall",
       "tags": [
         "icons",
@@ -933,7 +933,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-gear-process-blue",
+      "id": "bbmey2db",
       "name": "gear-process-blue",
       "tags": [
         "icons",
@@ -952,7 +952,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-gear-process-gold",
+      "id": "4ai4avpe",
       "name": "gear-process-gold",
       "tags": [
         "icons",
@@ -971,7 +971,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-hash-maps--mono-black",
+      "id": "xcvhd243",
       "name": "hash-maps--mono-black",
       "tags": [
         "icons",
@@ -991,7 +991,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-hash-maps--mono-white",
+      "id": "mdxe5pj6",
       "name": "hash-maps--mono-white",
       "tags": [
         "icons",
@@ -1011,7 +1011,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-hash-maps-gold",
+      "id": "enp9la6z",
       "name": "hash-maps-gold",
       "tags": [
         "icons",
@@ -1030,7 +1030,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-ilb-backend-ui-clear-blue",
+      "id": "1jmkvcz3",
       "name": "ilb-backend-ui-clear-blue",
       "tags": [
         "icons",
@@ -1054,7 +1054,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-ilb-backend-ui-mono",
+      "id": "n4qvwp5f",
       "name": "ilb-backend-ui-mono",
       "tags": [
         "icons",
@@ -1077,7 +1077,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-ilb-services-ui-clear-blue",
+      "id": "gcyuno5g",
       "name": "ilb-services-ui-clear-blue",
       "tags": [
         "icons",
@@ -1101,7 +1101,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-ilb-services-ui-mono",
+      "id": "0smqtqv4",
       "name": "ilb-services-ui-mono",
       "tags": [
         "icons",
@@ -1124,7 +1124,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-ilb-virtualip-ui-clear-blue",
+      "id": "0y1zw99w",
       "name": "ilb-virtualip-ui-clear-blue",
       "tags": [
         "icons",
@@ -1148,7 +1148,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-ilb-virtualip-ui-mono",
+      "id": "ailkguzw",
       "name": "ilb-virtualip-ui-mono",
       "tags": [
         "icons",
@@ -1171,7 +1171,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-json-doc-generic",
+      "id": "6k9wbdei",
       "name": "json-doc-generic",
       "tags": [
         "icons",
@@ -1190,7 +1190,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-laptop",
+      "id": "806cg61l",
       "name": "laptop",
       "tags": [
         "icons",
@@ -1207,7 +1207,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-laptop-generic",
+      "id": "56fxs9rp",
       "name": "laptop-generic",
       "tags": [
         "icons",
@@ -1224,7 +1224,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-library-logo-ebeejedi",
+      "id": "iiw7roh3",
       "name": "library-logo-ebeejedi",
       "tags": [
         "icons",
@@ -1243,7 +1243,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-lock-opened-blue",
+      "id": "bd57uhp0",
       "name": "lock-opened-blue",
       "tags": [
         "icons",
@@ -1262,7 +1262,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-lock-opened-gold",
+      "id": "t2yzzwds",
       "name": "lock-opened-gold",
       "tags": [
         "icons",
@@ -1281,7 +1281,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-metrics-gold",
+      "id": "x2djc70b",
       "name": "metrics-gold",
       "tags": [
         "icons",
@@ -1299,7 +1299,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-metrics-mono-black",
+      "id": "dg2z2ncn",
       "name": "metrics-mono-black",
       "tags": [
         "icons",
@@ -1318,7 +1318,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-metrics-mono-white",
+      "id": "jxey23ej",
       "name": "metrics-mono-white",
       "tags": [
         "icons",
@@ -1337,7 +1337,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-mitigate-gold",
+      "id": "qj9by7fk",
       "name": "mitigate-gold",
       "tags": [
         "icons",
@@ -1355,7 +1355,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-mitigate-gold-full",
+      "id": "taubkss1",
       "name": "mitigate-gold-full",
       "tags": [
         "icons",
@@ -1374,7 +1374,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-namespace-pod-cube-gold",
+      "id": "erndi6sf",
       "name": "namespace-pod-cube-gold",
       "tags": [
         "icons",
@@ -1394,7 +1394,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-namespace-pod-cube-mono-black",
+      "id": "q846fsmq",
       "name": "namespace-pod-cube-mono-black",
       "tags": [
         "icons",
@@ -1415,7 +1415,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-namespace-pod-cube-mono-white",
+      "id": "io0kuawd",
       "name": "namespace-pod-cube-mono-white",
       "tags": [
         "icons",
@@ -1436,7 +1436,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-network-eth-gold",
+      "id": "8xdqankb",
       "name": "network-eth-gold",
       "tags": [
         "icons",
@@ -1455,7 +1455,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-network-eth-mono-black",
+      "id": "fr6um55x",
       "name": "network-eth-mono-black",
       "tags": [
         "icons",
@@ -1475,7 +1475,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-network-eth-mono-white",
+      "id": "ywe4uryp",
       "name": "network-eth-mono-white",
       "tags": [
         "icons",
@@ -1495,7 +1495,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-network-security-ui",
+      "id": "3qbak07c",
       "name": "network-security-ui",
       "tags": [
         "icons",
@@ -1516,7 +1516,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-network-security-ui-clear-blue",
+      "id": "rkpix07d",
       "name": "network-security-ui-clear-blue",
       "tags": [
         "icons",
@@ -1539,7 +1539,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-network-security-ui-mono",
+      "id": "1pno800e",
       "name": "network-security-ui-mono",
       "tags": [
         "icons",
@@ -1561,7 +1561,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-ns-escape-blue",
+      "id": "7iv514fc",
       "name": "ns-escape-blue",
       "tags": [
         "icons",
@@ -1580,7 +1580,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-ns-escape-gold",
+      "id": "u8oyxse8",
       "name": "ns-escape-gold",
       "tags": [
         "icons",
@@ -1599,7 +1599,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-observability-search-with-lens",
+      "id": "ypigvch2",
       "name": "observability-search-with-lens",
       "tags": [
         "icons",
@@ -1618,7 +1618,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-observe-gold",
+      "id": "a27l4xii",
       "name": "observe-gold",
       "tags": [
         "icons",
@@ -1636,7 +1636,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-observe-gold-full",
+      "id": "ix9syupy",
       "name": "observe-gold-full",
       "tags": [
         "icons",
@@ -1655,7 +1655,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-planet-internet-blue",
+      "id": "uttfihqh",
       "name": "planet-internet-blue",
       "tags": [
         "icons",
@@ -1674,7 +1674,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-planet-internet-gold",
+      "id": "uynbusnw",
       "name": "planet-internet-gold",
       "tags": [
         "icons",
@@ -1693,7 +1693,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-policies-ui",
+      "id": "abrx3b6g",
       "name": "policies-ui",
       "tags": [
         "icons",
@@ -1713,7 +1713,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-policies-ui-clear-blue",
+      "id": "khu10uqb",
       "name": "policies-ui-clear-blue",
       "tags": [
         "icons",
@@ -1735,7 +1735,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-policies-ui-mono",
+      "id": "n96jskx2",
       "name": "policies-ui-mono",
       "tags": [
         "icons",
@@ -1756,7 +1756,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-policy-doc-generic",
+      "id": "do6ue5gd",
       "name": "policy-doc-generic",
       "tags": [
         "icons",
@@ -1775,7 +1775,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-policy-doc-with-binoculars",
+      "id": "tilcs98f",
       "name": "policy-doc-with-binoculars",
       "tags": [
         "icons",
@@ -1794,7 +1794,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-policy-doc-with-gavel",
+      "id": "w87ah1o3",
       "name": "policy-doc-with-gavel",
       "tags": [
         "icons",
@@ -1813,7 +1813,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-protect-gold",
+      "id": "cwjnq0xf",
       "name": "protect-gold",
       "tags": [
         "icons",
@@ -1831,7 +1831,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-protect-gold-full",
+      "id": "03gu1ufg",
       "name": "protect-gold-full",
       "tags": [
         "icons",
@@ -1850,7 +1850,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-reject-red-circle",
+      "id": "c43bf2u4",
       "name": "reject-red-circle",
       "tags": [
         "icons",
@@ -1866,7 +1866,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-ring-buffer--mono-black",
+      "id": "gtglu1ob",
       "name": "ring-buffer--mono-black",
       "tags": [
         "icons",
@@ -1886,7 +1886,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-ring-buffer--mono-white",
+      "id": "b7ggnths",
       "name": "ring-buffer--mono-white",
       "tags": [
         "icons",
@@ -1906,7 +1906,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-ring-buffer-gold",
+      "id": "ma4mgy4d",
       "name": "ring-buffer-gold",
       "tags": [
         "icons",
@@ -1925,7 +1925,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-seq-attack-blue",
+      "id": "c8irjikh",
       "name": "seq-attack-blue",
       "tags": [
         "icons",
@@ -1944,7 +1944,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-seq-attack-gold",
+      "id": "arqiksyk",
       "name": "seq-attack-gold",
       "tags": [
         "icons",
@@ -1963,7 +1963,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-settings-with-arrows",
+      "id": "nrlwi7fw",
       "name": "settings-with-arrows",
       "tags": [
         "icons",
@@ -1981,7 +1981,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-siem-generic",
+      "id": "wgixz6i7",
       "name": "siem-generic",
       "tags": [
         "icons",
@@ -1999,7 +1999,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-smart-collector--mono-black",
+      "id": "hv55tb6b",
       "name": "smart-collector--mono-black",
       "tags": [
         "icons",
@@ -2019,7 +2019,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-smart-collector--mono-white",
+      "id": "fwvsylxe",
       "name": "smart-collector--mono-white",
       "tags": [
         "icons",
@@ -2039,7 +2039,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-smart-collector-gold",
+      "id": "z3pn2tdh",
       "name": "smart-collector-gold",
       "tags": [
         "icons",
@@ -2058,7 +2058,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-smartphone-generic",
+      "id": "6rp0821z",
       "name": "smartphone-generic",
       "tags": [
         "icons",
@@ -2076,7 +2076,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-stack-traces-gold",
+      "id": "0zw71dvp",
       "name": "stack-traces-gold",
       "tags": [
         "icons",
@@ -2095,7 +2095,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-stack-traces-mono-black",
+      "id": "06nq223y",
       "name": "stack-traces-mono-black",
       "tags": [
         "icons",
@@ -2115,7 +2115,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-stack-traces-mono-white",
+      "id": "2f3dpteg",
       "name": "stack-traces-mono-white",
       "tags": [
         "icons",
@@ -2135,7 +2135,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-storage-gold",
+      "id": "ywxxuuqw",
       "name": "storage-gold",
       "tags": [
         "icons",
@@ -2155,7 +2155,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-storage-mono-black",
+      "id": "21gnqkc4",
       "name": "storage-mono-black",
       "tags": [
         "icons",
@@ -2176,7 +2176,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-storage-mono-white",
+      "id": "eycnmvnc",
       "name": "storage-mono-white",
       "tags": [
         "icons",
@@ -2197,7 +2197,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-syscall-activity-blue",
+      "id": "rqp49kb9",
       "name": "syscall-activity-blue",
       "tags": [
         "icons",
@@ -2216,7 +2216,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-syscall-activity-gold",
+      "id": "9n70e50b",
       "name": "syscall-activity-gold",
       "tags": [
         "icons",
@@ -2235,7 +2235,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-system-calls-gold",
+      "id": "jr2l46ak",
       "name": "system-calls-gold",
       "tags": [
         "icons",
@@ -2254,7 +2254,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-system-calls-mono-black",
+      "id": "wx7f4ozb",
       "name": "system-calls-mono-black",
       "tags": [
         "icons",
@@ -2274,7 +2274,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-system-calls-mono-white",
+      "id": "dfrpdffs",
       "name": "system-calls-mono-white",
       "tags": [
         "icons",
@@ -2294,7 +2294,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-tcp-ip-network-connect-gold",
+      "id": "fdbb726z",
       "name": "tcp-ip-network-connect-gold",
       "tags": [
         "icons",
@@ -2315,7 +2315,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-tcp-ip-network-connect-mono-black",
+      "id": "70pfmiv8",
       "name": "tcp-ip-network-connect-mono-black",
       "tags": [
         "icons",
@@ -2337,7 +2337,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-tcp-ip-network-connect-mono-white",
+      "id": "4gprfeu9",
       "name": "tcp-ip-network-connect-mono-white",
       "tags": [
         "icons",
@@ -2359,7 +2359,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-troubleshoot-gold",
+      "id": "i94s98wr",
       "name": "troubleshoot-gold",
       "tags": [
         "icons",
@@ -2377,7 +2377,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-troubleshoot-gold-full",
+      "id": "ggdvswe9",
       "name": "troubleshoot-gold-full",
       "tags": [
         "icons",
@@ -2396,7 +2396,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-vfs-gold",
+      "id": "cs8hvwv4",
       "name": "vfs-gold",
       "tags": [
         "icons",
@@ -2414,7 +2414,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-vfs-mono-black",
+      "id": "slqwsn3o",
       "name": "vfs-mono-black",
       "tags": [
         "icons",
@@ -2433,7 +2433,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-vfs-mono-white",
+      "id": "8cvubupa",
       "name": "vfs-mono-white",
       "tags": [
         "icons",
@@ -2452,7 +2452,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-vm",
+      "id": "q8p82wml",
       "name": "vm",
       "tags": [
         "icons",
@@ -2469,7 +2469,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-vm-dark-back-mono",
+      "id": "hic58ydx",
       "name": "vm-dark-back-mono",
       "tags": [
         "icons",
@@ -2489,7 +2489,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-vm-k8s-color-mono",
+      "id": "kugpdnd6",
       "name": "vm-k8s-color-mono",
       "tags": [
         "icons",
@@ -2508,7 +2508,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-vm-mono",
+      "id": "hnu38n2y",
       "name": "vm-mono",
       "tags": [
         "icons",
@@ -2526,7 +2526,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-web-ui-interface-window-user-frontend-client",
+      "id": "uo6fljde",
       "name": "web-ui-interface-window-user-frontend-client",
       "tags": [
         "icons",
@@ -2549,7 +2549,7 @@
       "visibility": "public"
     },
     {
-      "id": "icons-yaml-doc-generic",
+      "id": "z87h1awz",
       "name": "yaml-doc-generic",
       "tags": [
         "icons",
@@ -2568,7 +2568,7 @@
       "visibility": "public"
     },
     {
-      "id": "illustrations-ebpf-cilium-iptables-kubernetes",
+      "id": "b1tu5wwi",
       "name": "ebpf-cilium-iptables-kubernetes",
       "tags": [
         "illustrations",
@@ -2588,7 +2588,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-adobe-full",
+      "id": "zuezed68",
       "name": "adobe-full",
       "tags": [
         "logos",
@@ -2605,7 +2605,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-adobe-horizontal",
+      "id": "gl9ek37m",
       "name": "adobe-horizontal",
       "tags": [
         "logos",
@@ -2622,7 +2622,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-alibabacloud",
+      "id": "omrlel31",
       "name": "alibabacloud",
       "tags": [
         "logos",
@@ -2638,7 +2638,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-alibabacloud-color-horizontal",
+      "id": "31oilqtb",
       "name": "alibabacloud-color-horizontal",
       "tags": [
         "logos",
@@ -2656,7 +2656,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-alibabacloud-dark-horizontal",
+      "id": "23uiavws",
       "name": "alibabacloud-dark-horizontal",
       "tags": [
         "logos",
@@ -2674,7 +2674,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-amazon",
+      "id": "s2yz0wq4",
       "name": "amazon",
       "tags": [
         "logos",
@@ -2690,7 +2690,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-amazon-ecs",
+      "id": "t3bqz8f5",
       "name": "amazon-ecs",
       "tags": [
         "logos",
@@ -2707,7 +2707,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-amazon-eks",
+      "id": "2rzqy9or",
       "name": "amazon-eks",
       "tags": [
         "logos",
@@ -2724,7 +2724,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-android",
+      "id": "qp6qsfs7",
       "name": "android",
       "tags": [
         "logos",
@@ -2740,7 +2740,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-apache-cassandra-db",
+      "id": "eialkipw",
       "name": "apache-cassandra-db",
       "tags": [
         "logos",
@@ -2758,7 +2758,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-apache-zookeeper",
+      "id": "q3fhgsdp",
       "name": "apache-zookeeper",
       "tags": [
         "logos",
@@ -2774,7 +2774,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-auth0",
+      "id": "cp50v3qi",
       "name": "auth0",
       "tags": [
         "logos",
@@ -2792,7 +2792,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-authy",
+      "id": "vd72xo1z",
       "name": "authy",
       "tags": [
         "logos",
@@ -2810,7 +2810,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-aws",
+      "id": "tdgitb8f",
       "name": "aws",
       "tags": [
         "logos",
@@ -2828,7 +2828,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-aws-dark-back",
+      "id": "512if5dz",
       "name": "aws-dark-back",
       "tags": [
         "logos",
@@ -2848,7 +2848,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-azure",
+      "id": "syi1tu11",
       "name": "azure",
       "tags": [
         "logos",
@@ -2866,7 +2866,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-azure-full",
+      "id": "jsezcvhs",
       "name": "azure-full",
       "tags": [
         "logos",
@@ -2885,7 +2885,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-bash",
+      "id": "c2qvdd6p",
       "name": "bash",
       "tags": [
         "logos",
@@ -2904,7 +2904,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-bcc",
+      "id": "lwud69g5",
       "name": "bcc",
       "tags": [
         "logos",
@@ -2923,7 +2923,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-bell",
+      "id": "s0kx0szd",
       "name": "bell",
       "tags": [
         "logos",
@@ -2939,7 +2939,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-bpftrace",
+      "id": "m0rlrx1q",
       "name": "bpftrace",
       "tags": [
         "logos",
@@ -2956,7 +2956,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-cilium",
+      "id": "cruc3ojc",
       "name": "cilium",
       "tags": [
         "logos",
@@ -2973,7 +2973,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-cilium-full",
+      "id": "b93xo4n9",
       "name": "cilium-full",
       "tags": [
         "logos",
@@ -2990,7 +2990,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-cilium-full-dark-back",
+      "id": "kzwt3ydo",
       "name": "cilium-full-dark-back",
       "tags": [
         "logos",
@@ -3007,7 +3007,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-cilium-full-dark-back-mono",
+      "id": "envx5ib7",
       "name": "cilium-full-dark-back-mono",
       "tags": [
         "logos",
@@ -3024,7 +3024,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-cilium-full-mono",
+      "id": "mzj2ykh6",
       "name": "cilium-full-mono",
       "tags": [
         "logos",
@@ -3041,7 +3041,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-cilium-horizontal",
+      "id": "cu8rc1xs",
       "name": "cilium-horizontal",
       "tags": [
         "logos",
@@ -3059,7 +3059,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-cilium-horizontal-dark-back",
+      "id": "961qtgmp",
       "name": "cilium-horizontal-dark-back",
       "tags": [
         "logos",
@@ -3078,7 +3078,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-cilium-horizontal-mono",
+      "id": "sc9scz33",
       "name": "cilium-horizontal-mono",
       "tags": [
         "logos",
@@ -3097,7 +3097,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-cilium-horizontal-mono-dark-back",
+      "id": "wsy24wbe",
       "name": "cilium-horizontal-mono-dark-back",
       "tags": [
         "logos",
@@ -3117,7 +3117,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-cilium-mono",
+      "id": "i0bjc6ur",
       "name": "cilium-mono",
       "tags": [
         "logos",
@@ -3135,7 +3135,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-cilium-mono-dark-back",
+      "id": "celm2v1x",
       "name": "cilium-mono-dark-back",
       "tags": [
         "logos",
@@ -3154,7 +3154,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-cilium-wordmark",
+      "id": "c3xsrbgd",
       "name": "cilium-wordmark",
       "tags": [
         "logos",
@@ -3172,7 +3172,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-cilium-wordmark-dark-back",
+      "id": "7kbkbbqr",
       "name": "cilium-wordmark-dark-back",
       "tags": [
         "logos",
@@ -3191,7 +3191,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-cisco",
+      "id": "u3cpb02s",
       "name": "cisco",
       "tags": [
         "logos",
@@ -3209,7 +3209,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-cisco-mono",
+      "id": "0pdqn6mp",
       "name": "cisco-mono",
       "tags": [
         "logos",
@@ -3227,7 +3227,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-cncf",
+      "id": "mjvig9ld",
       "name": "cncf",
       "tags": [
         "logos",
@@ -3244,7 +3244,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-cncf-horizontal",
+      "id": "kinpxfzc",
       "name": "cncf-horizontal",
       "tags": [
         "logos",
@@ -3262,7 +3262,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-cni",
+      "id": "xuhsiu22",
       "name": "cni",
       "tags": [
         "logos",
@@ -3279,7 +3279,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-cobol",
+      "id": "vk0fazus",
       "name": "cobol",
       "tags": [
         "logos",
@@ -3296,7 +3296,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-couch-db",
+      "id": "j7c8xzrg",
       "name": "couch-db",
       "tags": [
         "logos",
@@ -3315,7 +3315,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-cplusplus",
+      "id": "scw9xnzp",
       "name": "cplusplus",
       "tags": [
         "logos",
@@ -3334,7 +3334,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-csharp",
+      "id": "o7kk32sn",
       "name": "csharp",
       "tags": [
         "logos",
@@ -3353,7 +3353,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-dart",
+      "id": "67rgi3sn",
       "name": "dart",
       "tags": [
         "logos",
@@ -3372,7 +3372,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-datadog",
+      "id": "a2613ju1",
       "name": "datadog",
       "tags": [
         "logos",
@@ -3389,7 +3389,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-docker",
+      "id": "la1gymiq",
       "name": "docker",
       "tags": [
         "logos",
@@ -3411,7 +3411,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-docker-horizontal",
+      "id": "oui4ync4",
       "name": "docker-horizontal",
       "tags": [
         "logos",
@@ -3434,7 +3434,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-docker-horizontal-wordmark",
+      "id": "nmzkj5h9",
       "name": "docker-horizontal-wordmark",
       "tags": [
         "logos",
@@ -3458,7 +3458,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-duo",
+      "id": "t14h7pio",
       "name": "duo",
       "tags": [
         "logos",
@@ -3477,7 +3477,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-ebay",
+      "id": "zbojh136",
       "name": "ebay",
       "tags": [
         "logos",
@@ -3496,7 +3496,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-ebpf",
+      "id": "bffsw5wu",
       "name": "ebpf",
       "tags": [
         "logos",
@@ -3514,7 +3514,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-ebpf-full",
+      "id": "np4m7y41",
       "name": "ebpf-full",
       "tags": [
         "logos",
@@ -3533,7 +3533,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-ebpf-full-dark-back",
+      "id": "2i5y0qdc",
       "name": "ebpf-full-dark-back",
       "tags": [
         "logos",
@@ -3554,7 +3554,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-ebpf-full-dark-back-mono",
+      "id": "08p0r6mj",
       "name": "ebpf-full-dark-back-mono",
       "tags": [
         "logos",
@@ -3576,7 +3576,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-ebpf-full-mono",
+      "id": "wsh5qd63",
       "name": "ebpf-full-mono",
       "tags": [
         "logos",
@@ -3596,7 +3596,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-ebpf-horizontal",
+      "id": "15793z7z",
       "name": "ebpf-horizontal",
       "tags": [
         "logos",
@@ -3615,7 +3615,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-ebpf-horizontal-dark-back",
+      "id": "oz4kxglx",
       "name": "ebpf-horizontal-dark-back",
       "tags": [
         "logos",
@@ -3636,7 +3636,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-ebpf-horizontal-mono",
+      "id": "nagv4wgl",
       "name": "ebpf-horizontal-mono",
       "tags": [
         "logos",
@@ -3656,7 +3656,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-ebpf-horizontal-mono-dark-back",
+      "id": "33rhhaqu",
       "name": "ebpf-horizontal-mono-dark-back",
       "tags": [
         "logos",
@@ -3678,7 +3678,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-ebpf-mono",
+      "id": "bwhh3lnv",
       "name": "ebpf-mono",
       "tags": [
         "logos",
@@ -3697,7 +3697,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-ebpf-mono-dark-back",
+      "id": "11usgh5k",
       "name": "ebpf-mono-dark-back",
       "tags": [
         "logos",
@@ -3718,7 +3718,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-ebpf-wordmark",
+      "id": "f7z5eqzp",
       "name": "ebpf-wordmark",
       "tags": [
         "logos",
@@ -3737,7 +3737,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-ebpf-wordmark-dark-back",
+      "id": "a1muxj6i",
       "name": "ebpf-wordmark-dark-back",
       "tags": [
         "logos",
@@ -3758,7 +3758,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-egress-gateway",
+      "id": "k1ccfjjl",
       "name": "egress-gateway",
       "tags": [
         "logos",
@@ -3777,7 +3777,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-egress-gateway-full",
+      "id": "i4o7yn6c",
       "name": "egress-gateway-full",
       "tags": [
         "logos",
@@ -3797,7 +3797,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-egress-gateway-full-centered",
+      "id": "7i5g7ye7",
       "name": "egress-gateway-full-centered",
       "tags": [
         "logos",
@@ -3818,7 +3818,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-egress-gateway-full-centered-dark-back",
+      "id": "rfotzvlg",
       "name": "egress-gateway-full-centered-dark-back",
       "tags": [
         "logos",
@@ -3841,7 +3841,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-egress-gateway-full-dark-back",
+      "id": "a8v48uok",
       "name": "egress-gateway-full-dark-back",
       "tags": [
         "logos",
@@ -3863,7 +3863,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-egress-gateway-full-dark-back-mono",
+      "id": "m9p56apd",
       "name": "egress-gateway-full-dark-back-mono",
       "tags": [
         "logos",
@@ -3886,7 +3886,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-egress-gateway-full-dark-back-mono-centered",
+      "id": "ofbkcf55",
       "name": "egress-gateway-full-dark-back-mono-centered",
       "tags": [
         "logos",
@@ -3910,7 +3910,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-egress-gateway-full-mono",
+      "id": "c0r7d41t",
       "name": "egress-gateway-full-mono",
       "tags": [
         "logos",
@@ -3931,7 +3931,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-egress-gateway-full-mono-centered",
+      "id": "gf66jwqv",
       "name": "egress-gateway-full-mono-centered",
       "tags": [
         "logos",
@@ -3953,7 +3953,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-egress-gateway-horizontal",
+      "id": "p6zjz1vf",
       "name": "egress-gateway-horizontal",
       "tags": [
         "logos",
@@ -3973,7 +3973,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-egress-gateway-horizontal-dark-back",
+      "id": "2maqb00p",
       "name": "egress-gateway-horizontal-dark-back",
       "tags": [
         "logos",
@@ -3995,7 +3995,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-egress-gateway-horizontal-mono",
+      "id": "t09g3pcl",
       "name": "egress-gateway-horizontal-mono",
       "tags": [
         "logos",
@@ -4016,7 +4016,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-egress-gateway-horizontal-mono-dark-back",
+      "id": "xktgkq6t",
       "name": "egress-gateway-horizontal-mono-dark-back",
       "tags": [
         "logos",
@@ -4039,7 +4039,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-egress-gateway-mono",
+      "id": "g75p1x9m",
       "name": "egress-gateway-mono",
       "tags": [
         "logos",
@@ -4059,7 +4059,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-egress-gateway-mono-dark-back",
+      "id": "n0c6igy5",
       "name": "egress-gateway-mono-dark-back",
       "tags": [
         "logos",
@@ -4081,7 +4081,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-egress-gateway-wordmark-centered",
+      "id": "fek8p6w1",
       "name": "egress-gateway-wordmark-centered",
       "tags": [
         "logos",
@@ -4102,7 +4102,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-egress-gateway-wordmark-centered-dark-back",
+      "id": "ep1ev6ws",
       "name": "egress-gateway-wordmark-centered-dark-back",
       "tags": [
         "logos",
@@ -4125,7 +4125,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-egress-gateway-wordmark-left",
+      "id": "yuvbubl8",
       "name": "egress-gateway-wordmark-left",
       "tags": [
         "logos",
@@ -4146,7 +4146,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-egress-gateway-wordmark-left-dark-back",
+      "id": "e2hjo034",
       "name": "egress-gateway-wordmark-left-dark-back",
       "tags": [
         "logos",
@@ -4169,7 +4169,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-elastic-analyze",
+      "id": "p3xob6tb",
       "name": "elastic-analyze",
       "tags": [
         "logos",
@@ -4186,7 +4186,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-elastic-apm",
+      "id": "jtrtglwr",
       "name": "elastic-apm",
       "tags": [
         "logos",
@@ -4203,7 +4203,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-elastic-app-search",
+      "id": "kjahoggl",
       "name": "elastic-app-search",
       "tags": [
         "logos",
@@ -4220,7 +4220,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-elastic-beats",
+      "id": "p2j5tpt8",
       "name": "elastic-beats",
       "tags": [
         "logos",
@@ -4238,7 +4238,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-elastic-cloud",
+      "id": "z2hbw7nl",
       "name": "elastic-cloud",
       "tags": [
         "logos",
@@ -4256,7 +4256,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-elastic-cloud-enterprise",
+      "id": "6mzm7oaj",
       "name": "elastic-cloud-enterprise",
       "tags": [
         "logos",
@@ -4275,7 +4275,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-elastic-cloud-kubernetes",
+      "id": "x3li0aqx",
       "name": "elastic-cloud-kubernetes",
       "tags": [
         "logos",
@@ -4294,7 +4294,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-elastic-endpoint-security",
+      "id": "uqvmh94i",
       "name": "elastic-endpoint-security",
       "tags": [
         "logos",
@@ -4313,7 +4313,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-elastic-full",
+      "id": "uzmfzko5",
       "name": "elastic-full",
       "tags": [
         "logos",
@@ -4331,7 +4331,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-elastic-horizontal",
+      "id": "ktctk19r",
       "name": "elastic-horizontal",
       "tags": [
         "logos",
@@ -4349,7 +4349,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-elastic-kibana",
+      "id": "0rrgi4tt",
       "name": "elastic-kibana",
       "tags": [
         "logos",
@@ -4367,7 +4367,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-elastic-logs",
+      "id": "j5itmo10",
       "name": "elastic-logs",
       "tags": [
         "logos",
@@ -4385,7 +4385,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-elastic-logstash",
+      "id": "sjdk8wm7",
       "name": "elastic-logstash",
       "tags": [
         "logos",
@@ -4403,7 +4403,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-elastic-maps",
+      "id": "x3mkbia8",
       "name": "elastic-maps",
       "tags": [
         "logos",
@@ -4421,7 +4421,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-elastic-metrics",
+      "id": "3n7dfk7a",
       "name": "elastic-metrics",
       "tags": [
         "logos",
@@ -4439,7 +4439,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-elastic-observability",
+      "id": "p9x66hgy",
       "name": "elastic-observability",
       "tags": [
         "logos",
@@ -4457,7 +4457,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-elastic-search",
+      "id": "43wz5w64",
       "name": "elastic-search",
       "tags": [
         "logos",
@@ -4475,7 +4475,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-elastic-search-enterprise",
+      "id": "6yhv67ow",
       "name": "elastic-search-enterprise",
       "tags": [
         "logos",
@@ -4494,7 +4494,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-elastic-security",
+      "id": "ekgp0n7o",
       "name": "elastic-security",
       "tags": [
         "logos",
@@ -4512,7 +4512,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-elastic-siem",
+      "id": "qjcf2o4c",
       "name": "elastic-siem",
       "tags": [
         "logos",
@@ -4530,7 +4530,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-elastic-site-search",
+      "id": "uvqomwrc",
       "name": "elastic-site-search",
       "tags": [
         "logos",
@@ -4549,7 +4549,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-elastic-stack",
+      "id": "yzh602dw",
       "name": "elastic-stack",
       "tags": [
         "logos",
@@ -4567,7 +4567,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-elastic-uptime",
+      "id": "e3uvc6vv",
       "name": "elastic-uptime",
       "tags": [
         "logos",
@@ -4585,7 +4585,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-elastic-workplace-search",
+      "id": "13s8tmgm",
       "name": "elastic-workplace-search",
       "tags": [
         "logos",
@@ -4604,7 +4604,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-envoy",
+      "id": "7tc6adz9",
       "name": "envoy",
       "tags": [
         "logos",
@@ -4621,7 +4621,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-envoy-horizontal",
+      "id": "wmuemjvk",
       "name": "envoy-horizontal",
       "tags": [
         "logos",
@@ -4639,7 +4639,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-falco",
+      "id": "izc9e6xh",
       "name": "falco",
       "tags": [
         "logos",
@@ -4656,7 +4656,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-fluentd-full",
+      "id": "kb4a500v",
       "name": "fluentd-full",
       "tags": [
         "logos",
@@ -4674,7 +4674,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-fortran",
+      "id": "3v07l1bl",
       "name": "fortran",
       "tags": [
         "logos",
@@ -4692,7 +4692,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-github",
+      "id": "arjc8hp8",
       "name": "github",
       "tags": [
         "logos",
@@ -4709,7 +4709,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-github-octocat",
+      "id": "zm4cyh3r",
       "name": "github-octocat",
       "tags": [
         "logos",
@@ -4727,7 +4727,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-github-wordmark",
+      "id": "4czwbwkg",
       "name": "github-wordmark",
       "tags": [
         "logos",
@@ -4744,7 +4744,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-gitlab",
+      "id": "9rj8yv84",
       "name": "gitlab",
       "tags": [
         "logos",
@@ -4761,7 +4761,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-gitlab-horizontal",
+      "id": "7nnu40o4",
       "name": "gitlab-horizontal",
       "tags": [
         "logos",
@@ -4779,7 +4779,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-go",
+      "id": "zca0vvnv",
       "name": "go",
       "tags": [
         "logos",
@@ -4796,7 +4796,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-go-gopher",
+      "id": "pdl2pl9e",
       "name": "go-gopher",
       "tags": [
         "logos",
@@ -4815,7 +4815,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-google",
+      "id": "8a9m83l9",
       "name": "google",
       "tags": [
         "logos",
@@ -4832,7 +4832,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-google-cloud",
+      "id": "6wjyp652",
       "name": "google-cloud",
       "tags": [
         "logos",
@@ -4850,7 +4850,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-google-cloud-full",
+      "id": "mi978lxa",
       "name": "google-cloud-full",
       "tags": [
         "logos",
@@ -4869,7 +4869,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-google-cloud-horizontal",
+      "id": "2l5qa93h",
       "name": "google-cloud-horizontal",
       "tags": [
         "logos",
@@ -4888,7 +4888,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-google-wordmark-color",
+      "id": "ioe22rey",
       "name": "google-wordmark-color",
       "tags": [
         "logos",
@@ -4906,7 +4906,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-grafana",
+      "id": "4zi31scf",
       "name": "grafana",
       "tags": [
         "logos",
@@ -4923,7 +4923,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-grafana-full",
+      "id": "2djyeswo",
       "name": "grafana-full",
       "tags": [
         "logos",
@@ -4940,7 +4940,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-graphql",
+      "id": "1czesn2m",
       "name": "graphql",
       "tags": [
         "logos",
@@ -4957,7 +4957,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-grpc",
+      "id": "wk7djw0f",
       "name": "grpc",
       "tags": [
         "logos",
@@ -4974,7 +4974,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-haskell",
+      "id": "rg897br9",
       "name": "haskell",
       "tags": [
         "logos",
@@ -4991,7 +4991,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-http",
+      "id": "6t588hkp",
       "name": "http",
       "tags": [
         "logos",
@@ -5008,7 +5008,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-hubble",
+      "id": "5kf2skyn",
       "name": "hubble",
       "tags": [
         "logos",
@@ -5026,7 +5026,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-hubble-full",
+      "id": "ccxwpakh",
       "name": "hubble-full",
       "tags": [
         "logos",
@@ -5044,7 +5044,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-hubble-full-dark-back",
+      "id": "yzucpqc6",
       "name": "hubble-full-dark-back",
       "tags": [
         "logos",
@@ -5064,7 +5064,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-hubble-full-dark-back-mono",
+      "id": "aunquu6g",
       "name": "hubble-full-dark-back-mono",
       "tags": [
         "logos",
@@ -5085,7 +5085,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-hubble-full-mono",
+      "id": "ppdqb94t",
       "name": "hubble-full-mono",
       "tags": [
         "logos",
@@ -5104,7 +5104,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-hubble-horizontal",
+      "id": "flr0af6y",
       "name": "hubble-horizontal",
       "tags": [
         "logos",
@@ -5122,7 +5122,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-hubble-horizontal-dark-back",
+      "id": "7rb9f8tc",
       "name": "hubble-horizontal-dark-back",
       "tags": [
         "logos",
@@ -5142,7 +5142,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-hubble-horizontal-mono",
+      "id": "2kng70kg",
       "name": "hubble-horizontal-mono",
       "tags": [
         "logos",
@@ -5161,7 +5161,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-hubble-horizontal-mono-dark-back",
+      "id": "kv4bvxk1",
       "name": "hubble-horizontal-mono-dark-back",
       "tags": [
         "logos",
@@ -5182,7 +5182,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-hubble-mono",
+      "id": "4cpgs34p",
       "name": "hubble-mono",
       "tags": [
         "logos",
@@ -5200,7 +5200,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-hubble-mono-dark-back",
+      "id": "28r1qc7c",
       "name": "hubble-mono-dark-back",
       "tags": [
         "logos",
@@ -5220,7 +5220,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-hubble-wordmark",
+      "id": "skhphg7y",
       "name": "hubble-wordmark",
       "tags": [
         "logos",
@@ -5238,7 +5238,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-hubble-wordmark-dark-back",
+      "id": "jtzxufor",
       "name": "hubble-wordmark-dark-back",
       "tags": [
         "logos",
@@ -5258,7 +5258,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-ibm-cloud",
+      "id": "szrlu89d",
       "name": "ibm-cloud",
       "tags": [
         "logos",
@@ -5274,7 +5274,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-ibm-cloud-full",
+      "id": "dax38w2t",
       "name": "ibm-cloud-full",
       "tags": [
         "logos",
@@ -5291,7 +5291,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-ibm-cloud-horizontal",
+      "id": "vm71bb61",
       "name": "ibm-cloud-horizontal",
       "tags": [
         "logos",
@@ -5308,7 +5308,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-isovalent",
+      "id": "5h084hm0",
       "name": "isovalent",
       "tags": [
         "logos",
@@ -5326,7 +5326,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-istio",
+      "id": "p885ljyq",
       "name": "istio",
       "tags": [
         "logos",
@@ -5342,7 +5342,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-istio-horizontal",
+      "id": "aw7a8ieq",
       "name": "istio-horizontal",
       "tags": [
         "logos",
@@ -5359,7 +5359,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-java",
+      "id": "zq336mjw",
       "name": "java",
       "tags": [
         "logos",
@@ -5376,7 +5376,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-javascript",
+      "id": "073jt6pb",
       "name": "javascript",
       "tags": [
         "logos",
@@ -5393,7 +5393,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-javascript-shield",
+      "id": "7gbq328p",
       "name": "javascript-shield",
       "tags": [
         "logos",
@@ -5411,7 +5411,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-json",
+      "id": "zxctf5zd",
       "name": "json",
       "tags": [
         "logos",
@@ -5428,7 +5428,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-jwt",
+      "id": "xp3noeue",
       "name": "jwt",
       "tags": [
         "logos",
@@ -5447,7 +5447,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-kafka",
+      "id": "bkx40lsx",
       "name": "kafka",
       "tags": [
         "logos",
@@ -5467,7 +5467,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-kafka-horizontal",
+      "id": "k250xhqb",
       "name": "kafka-horizontal",
       "tags": [
         "logos",
@@ -5484,7 +5484,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-katran",
+      "id": "ln18dtlq",
       "name": "katran",
       "tags": [
         "logos",
@@ -5501,7 +5501,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-kotlin",
+      "id": "lqxwhakb",
       "name": "kotlin",
       "tags": [
         "logos",
@@ -5518,7 +5518,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-kubernetes",
+      "id": "0rxh3zsv",
       "name": "kubernetes",
       "tags": [
         "logos",
@@ -5541,7 +5541,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-kubernetes-horizontal",
+      "id": "yjiyks1g",
       "name": "kubernetes-horizontal",
       "tags": [
         "logos",
@@ -5565,7 +5565,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-labs",
+      "id": "dwlf7up4",
       "name": "labs",
       "tags": [
         "logos",
@@ -5582,7 +5582,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-labs-full",
+      "id": "3t3n050p",
       "name": "labs-full",
       "tags": [
         "logos",
@@ -5600,7 +5600,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-labs-full-centered",
+      "id": "l96fqsyk",
       "name": "labs-full-centered",
       "tags": [
         "logos",
@@ -5619,7 +5619,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-labs-full-centered-dark-back",
+      "id": "ozu00oxh",
       "name": "labs-full-centered-dark-back",
       "tags": [
         "logos",
@@ -5639,7 +5639,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-labs-full-dark-back",
+      "id": "qs4uf7he",
       "name": "labs-full-dark-back",
       "tags": [
         "logos",
@@ -5658,7 +5658,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-labs-full-dark-back-mono",
+      "id": "d5levz7b",
       "name": "labs-full-dark-back-mono",
       "tags": [
         "logos",
@@ -5678,7 +5678,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-labs-full-dark-back-mono-centered",
+      "id": "anbqa67j",
       "name": "labs-full-dark-back-mono-centered",
       "tags": [
         "logos",
@@ -5699,7 +5699,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-labs-full-horizontal",
+      "id": "90foxgz3",
       "name": "labs-full-horizontal",
       "tags": [
         "logos",
@@ -5718,7 +5718,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-labs-full-horizontal-dark-back",
+      "id": "mfrgw5nb",
       "name": "labs-full-horizontal-dark-back",
       "tags": [
         "logos",
@@ -5738,7 +5738,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-labs-full-horizontal-mono",
+      "id": "e5zlk1fv",
       "name": "labs-full-horizontal-mono",
       "tags": [
         "logos",
@@ -5758,7 +5758,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-labs-full-horizontal-mono-dark-back",
+      "id": "ic3d18ls",
       "name": "labs-full-horizontal-mono-dark-back",
       "tags": [
         "logos",
@@ -5779,7 +5779,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-labs-full-mono",
+      "id": "xqh3un22",
       "name": "labs-full-mono",
       "tags": [
         "logos",
@@ -5798,7 +5798,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-labs-full-mono-centered",
+      "id": "p3govbic",
       "name": "labs-full-mono-centered",
       "tags": [
         "logos",
@@ -5818,7 +5818,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-labs-mono",
+      "id": "dp42u5ma",
       "name": "labs-mono",
       "tags": [
         "logos",
@@ -5836,7 +5836,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-labs-mono-dark-back",
+      "id": "95mzrycq",
       "name": "labs-mono-dark-back",
       "tags": [
         "logos",
@@ -5855,7 +5855,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-labs-wordmark-centered",
+      "id": "lw1n29q3",
       "name": "labs-wordmark-centered",
       "tags": [
         "logos",
@@ -5874,7 +5874,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-labs-wordmark-centered-dark-back",
+      "id": "6y1o2qmq",
       "name": "labs-wordmark-centered-dark-back",
       "tags": [
         "logos",
@@ -5894,7 +5894,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-labs-wordmark-left",
+      "id": "xf17uba6",
       "name": "labs-wordmark-left",
       "tags": [
         "logos",
@@ -5913,7 +5913,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-labs-wordmark-left-dark-back",
+      "id": "a0dqlypx",
       "name": "labs-wordmark-left-dark-back",
       "tags": [
         "logos",
@@ -5933,7 +5933,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-linux-tux",
+      "id": "w5v9sxbd",
       "name": "linux-tux",
       "tags": [
         "logos",
@@ -5950,7 +5950,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-llvm",
+      "id": "e3j3yxpl",
       "name": "llvm",
       "tags": [
         "logos",
@@ -5966,7 +5966,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-load-balancer",
+      "id": "99nghrfs",
       "name": "load-balancer",
       "tags": [
         "logos",
@@ -5985,7 +5985,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-load-balancer-full",
+      "id": "wvmi3gy2",
       "name": "load-balancer-full",
       "tags": [
         "logos",
@@ -6005,7 +6005,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-load-balancer-full-centered",
+      "id": "hqm2t2v9",
       "name": "load-balancer-full-centered",
       "tags": [
         "logos",
@@ -6026,7 +6026,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-load-balancer-full-centered-dark-back",
+      "id": "pdkstjhb",
       "name": "load-balancer-full-centered-dark-back",
       "tags": [
         "logos",
@@ -6048,7 +6048,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-load-balancer-full-dark-back",
+      "id": "n2lrw3lx",
       "name": "load-balancer-full-dark-back",
       "tags": [
         "logos",
@@ -6069,7 +6069,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-load-balancer-full-dark-back-mono",
+      "id": "mktvmhux",
       "name": "load-balancer-full-dark-back-mono",
       "tags": [
         "logos",
@@ -6091,7 +6091,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-load-balancer-full-dark-back-mono-centered",
+      "id": "c19vbs34",
       "name": "load-balancer-full-dark-back-mono-centered",
       "tags": [
         "logos",
@@ -6114,7 +6114,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-load-balancer-full-mono",
+      "id": "ezbnqhv5",
       "name": "load-balancer-full-mono",
       "tags": [
         "logos",
@@ -6135,7 +6135,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-load-balancer-full-mono-centered",
+      "id": "h6puvw1v",
       "name": "load-balancer-full-mono-centered",
       "tags": [
         "logos",
@@ -6157,7 +6157,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-load-balancer-horizontal",
+      "id": "ape6vdvr",
       "name": "load-balancer-horizontal",
       "tags": [
         "logos",
@@ -6177,7 +6177,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-load-balancer-horizontal-dark-back",
+      "id": "cihq3yel",
       "name": "load-balancer-horizontal-dark-back",
       "tags": [
         "logos",
@@ -6198,7 +6198,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-load-balancer-horizontal-mono",
+      "id": "7ul4mprs",
       "name": "load-balancer-horizontal-mono",
       "tags": [
         "logos",
@@ -6219,7 +6219,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-load-balancer-horizontal-mono-dark-back",
+      "id": "c8eexeq0",
       "name": "load-balancer-horizontal-mono-dark-back",
       "tags": [
         "logos",
@@ -6241,7 +6241,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-load-balancer-mono",
+      "id": "3ykzdflk",
       "name": "load-balancer-mono",
       "tags": [
         "logos",
@@ -6261,7 +6261,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-load-balancer-mono-dark-back",
+      "id": "w9jykrol",
       "name": "load-balancer-mono-dark-back",
       "tags": [
         "logos",
@@ -6282,7 +6282,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-load-balancer-wordmark-centered",
+      "id": "7ka3o6p1",
       "name": "load-balancer-wordmark-centered",
       "tags": [
         "logos",
@@ -6303,7 +6303,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-load-balancer-wordmark-centered-dark-back",
+      "id": "a9orxpz4",
       "name": "load-balancer-wordmark-centered-dark-back",
       "tags": [
         "logos",
@@ -6325,7 +6325,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-load-balancer-wordmark-left",
+      "id": "d1tq2my4",
       "name": "load-balancer-wordmark-left",
       "tags": [
         "logos",
@@ -6346,7 +6346,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-load-balancer-wordmark-left-dark-back",
+      "id": "5h5x8q0b",
       "name": "load-balancer-wordmark-left-dark-back",
       "tags": [
         "logos",
@@ -6368,7 +6368,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-mesh-networking",
+      "id": "9vkenp5v",
       "name": "mesh-networking",
       "tags": [
         "logos",
@@ -6387,7 +6387,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-mesh-networking-full",
+      "id": "5vf12468",
       "name": "mesh-networking-full",
       "tags": [
         "logos",
@@ -6407,7 +6407,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-mesh-networking-full-centered",
+      "id": "cgi940eb",
       "name": "mesh-networking-full-centered",
       "tags": [
         "logos",
@@ -6428,7 +6428,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-mesh-networking-full-centered-dark-back",
+      "id": "hudvaco1",
       "name": "mesh-networking-full-centered-dark-back",
       "tags": [
         "logos",
@@ -6450,7 +6450,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-mesh-networking-full-dark-back",
+      "id": "puycvxkp",
       "name": "mesh-networking-full-dark-back",
       "tags": [
         "logos",
@@ -6471,7 +6471,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-mesh-networking-full-dark-back-mono",
+      "id": "9jfjwpqd",
       "name": "mesh-networking-full-dark-back-mono",
       "tags": [
         "logos",
@@ -6493,7 +6493,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-mesh-networking-full-dark-back-mono-centered",
+      "id": "dpr1i22q",
       "name": "mesh-networking-full-dark-back-mono-centered",
       "tags": [
         "logos",
@@ -6516,7 +6516,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-mesh-networking-full-mono",
+      "id": "hpat693k",
       "name": "mesh-networking-full-mono",
       "tags": [
         "logos",
@@ -6537,7 +6537,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-mesh-networking-full-mono-centered",
+      "id": "eu466ndq",
       "name": "mesh-networking-full-mono-centered",
       "tags": [
         "logos",
@@ -6559,7 +6559,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-mesh-networking-horizontal",
+      "id": "o7a7m81z",
       "name": "mesh-networking-horizontal",
       "tags": [
         "logos",
@@ -6579,7 +6579,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-mesh-networking-horizontal-dark-back",
+      "id": "81s4ujcq",
       "name": "mesh-networking-horizontal-dark-back",
       "tags": [
         "logos",
@@ -6600,7 +6600,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-mesh-networking-horizontal-mono",
+      "id": "c7wj9tiw",
       "name": "mesh-networking-horizontal-mono",
       "tags": [
         "logos",
@@ -6621,7 +6621,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-mesh-networking-horizontal-mono-dark-back",
+      "id": "zpygva4l",
       "name": "mesh-networking-horizontal-mono-dark-back",
       "tags": [
         "logos",
@@ -6643,7 +6643,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-mesh-networking-mono",
+      "id": "lz9gohnp",
       "name": "mesh-networking-mono",
       "tags": [
         "logos",
@@ -6663,7 +6663,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-mesh-networking-mono-dark-back",
+      "id": "q55h5mpy",
       "name": "mesh-networking-mono-dark-back",
       "tags": [
         "logos",
@@ -6684,7 +6684,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-mesh-networking-wordmark-centered",
+      "id": "g0mwql6u",
       "name": "mesh-networking-wordmark-centered",
       "tags": [
         "logos",
@@ -6705,7 +6705,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-mesh-networking-wordmark-centered-dark-back",
+      "id": "7euxwrhq",
       "name": "mesh-networking-wordmark-centered-dark-back",
       "tags": [
         "logos",
@@ -6727,7 +6727,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-mesh-networking-wordmark-left",
+      "id": "f1puwcg5",
       "name": "mesh-networking-wordmark-left",
       "tags": [
         "logos",
@@ -6748,7 +6748,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-mesh-networking-wordmark-left-dark-back",
+      "id": "qsac7ay5",
       "name": "mesh-networking-wordmark-left-dark-back",
       "tags": [
         "logos",
@@ -6770,7 +6770,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-mesos",
+      "id": "kyffgjvg",
       "name": "mesos",
       "tags": [
         "logos",
@@ -6787,7 +6787,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-microsoft",
+      "id": "4v1zj4fe",
       "name": "microsoft",
       "tags": [
         "logos",
@@ -6803,7 +6803,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-microsoft-full",
+      "id": "73a4oqt5",
       "name": "microsoft-full",
       "tags": [
         "logos",
@@ -6820,7 +6820,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-microsoft-horizontal",
+      "id": "6exxunnt",
       "name": "microsoft-horizontal",
       "tags": [
         "logos",
@@ -6837,7 +6837,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-minikube",
+      "id": "uuh85xiq",
       "name": "minikube",
       "tags": [
         "logos",
@@ -6854,7 +6854,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-minikube-horizontal",
+      "id": "5glwnp5n",
       "name": "minikube-horizontal",
       "tags": [
         "logos",
@@ -6872,7 +6872,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-mirantis",
+      "id": "5idg3usr",
       "name": "mirantis",
       "tags": [
         "logos",
@@ -6888,7 +6888,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-mirantis-horizontal",
+      "id": "zt75vpi7",
       "name": "mirantis-horizontal",
       "tags": [
         "logos",
@@ -6905,7 +6905,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-mongo-forest-green",
+      "id": "wb3iiu3z",
       "name": "mongo-forest-green",
       "tags": [
         "logos",
@@ -6923,7 +6923,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-mongo-forest-green-horizontal",
+      "id": "b1efwtaf",
       "name": "mongo-forest-green-horizontal",
       "tags": [
         "logos",
@@ -6942,7 +6942,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-mongo-spring-green",
+      "id": "g1dyzn1t",
       "name": "mongo-spring-green",
       "tags": [
         "logos",
@@ -6961,7 +6961,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-mongo-spring-green-horizontal",
+      "id": "hzk4mj23",
       "name": "mongo-spring-green-horizontal",
       "tags": [
         "logos",
@@ -6981,7 +6981,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-netflix",
+      "id": "lyug3sju",
       "name": "netflix",
       "tags": [
         "logos",
@@ -6997,7 +6997,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-networking-for-kubernetes",
+      "id": "sq9fg191",
       "name": "networking-for-kubernetes",
       "tags": [
         "logos",
@@ -7019,7 +7019,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-networking-for-kubernetes-full",
+      "id": "zryxfeiw",
       "name": "networking-for-kubernetes-full",
       "tags": [
         "logos",
@@ -7042,7 +7042,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-networking-for-kubernetes-full-centered",
+      "id": "s6xp3b6q",
       "name": "networking-for-kubernetes-full-centered",
       "tags": [
         "logos",
@@ -7066,7 +7066,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-networking-for-kubernetes-full-centered-dark-back",
+      "id": "bdsjaay6",
       "name": "networking-for-kubernetes-full-centered-dark-back",
       "tags": [
         "logos",
@@ -7091,7 +7091,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-networking-for-kubernetes-full-dark-back",
+      "id": "bbwckbee",
       "name": "networking-for-kubernetes-full-dark-back",
       "tags": [
         "logos",
@@ -7115,7 +7115,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-networking-for-kubernetes-full-dark-back-mono",
+      "id": "p7ykqnn5",
       "name": "networking-for-kubernetes-full-dark-back-mono",
       "tags": [
         "logos",
@@ -7140,7 +7140,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-networking-for-kubernetes-full-dark-back-mono-centered",
+      "id": "k7b1sjje",
       "name": "networking-for-kubernetes-full-dark-back-mono-centered",
       "tags": [
         "logos",
@@ -7166,7 +7166,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-networking-for-kubernetes-full-mono",
+      "id": "vv9q6lds",
       "name": "networking-for-kubernetes-full-mono",
       "tags": [
         "logos",
@@ -7190,7 +7190,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-networking-for-kubernetes-full-mono-centered",
+      "id": "td3u5y52",
       "name": "networking-for-kubernetes-full-mono-centered",
       "tags": [
         "logos",
@@ -7215,7 +7215,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-networking-for-kubernetes-horizontal",
+      "id": "s932t1m0",
       "name": "networking-for-kubernetes-horizontal",
       "tags": [
         "logos",
@@ -7238,7 +7238,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-networking-for-kubernetes-horizontal-dark-back",
+      "id": "o9d09zeg",
       "name": "networking-for-kubernetes-horizontal-dark-back",
       "tags": [
         "logos",
@@ -7262,7 +7262,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-networking-for-kubernetes-horizontal-mono",
+      "id": "1ll9po81",
       "name": "networking-for-kubernetes-horizontal-mono",
       "tags": [
         "logos",
@@ -7286,7 +7286,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-networking-for-kubernetes-horizontal-mono-dark-back",
+      "id": "698f20i1",
       "name": "networking-for-kubernetes-horizontal-mono-dark-back",
       "tags": [
         "logos",
@@ -7311,7 +7311,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-networking-for-kubernetes-mono",
+      "id": "nja6a8hk",
       "name": "networking-for-kubernetes-mono",
       "tags": [
         "logos",
@@ -7334,7 +7334,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-networking-for-kubernetes-mono-dark-back",
+      "id": "ebf779cc",
       "name": "networking-for-kubernetes-mono-dark-back",
       "tags": [
         "logos",
@@ -7358,7 +7358,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-networking-for-kubernetes-wordmark-centered",
+      "id": "9u59hr8e",
       "name": "networking-for-kubernetes-wordmark-centered",
       "tags": [
         "logos",
@@ -7382,7 +7382,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-networking-for-kubernetes-wordmark-centered-dark-back",
+      "id": "07gexytf",
       "name": "networking-for-kubernetes-wordmark-centered-dark-back",
       "tags": [
         "logos",
@@ -7407,7 +7407,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-networking-for-kubernetes-wordmark-left",
+      "id": "cufcfll1",
       "name": "networking-for-kubernetes-wordmark-left",
       "tags": [
         "logos",
@@ -7431,7 +7431,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-networking-for-kubernetes-wordmark-left-dark-back",
+      "id": "td8ozebf",
       "name": "networking-for-kubernetes-wordmark-left-dark-back",
       "tags": [
         "logos",
@@ -7456,7 +7456,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-nginx",
+      "id": "oizztdvf",
       "name": "nginx",
       "tags": [
         "logos",
@@ -7472,7 +7472,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-nginx-text",
+      "id": "wj79og3w",
       "name": "nginx-text",
       "tags": [
         "logos",
@@ -7489,7 +7489,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-nodejs",
+      "id": "nd2nuucg",
       "name": "nodejs",
       "tags": [
         "logos",
@@ -7505,7 +7505,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-nodejs-hexagon",
+      "id": "dgolibtv",
       "name": "nodejs-hexagon",
       "tags": [
         "logos",
@@ -7522,7 +7522,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-nutanix",
+      "id": "k2cm3sg9",
       "name": "nutanix",
       "tags": [
         "logos",
@@ -7538,7 +7538,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-open-telemetry",
+      "id": "tlv6pfob",
       "name": "open-telemetry",
       "tags": [
         "logos",
@@ -7554,7 +7554,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-open-telemetry-horizontal",
+      "id": "8ng02ybk",
       "name": "open-telemetry-horizontal",
       "tags": [
         "logos",
@@ -7571,7 +7571,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-oracle",
+      "id": "j6r3gr1w",
       "name": "oracle",
       "tags": [
         "logos",
@@ -7587,7 +7587,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-oracle-cloud",
+      "id": "lcnuhoo7",
       "name": "oracle-cloud",
       "tags": [
         "logos",
@@ -7605,7 +7605,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-oracle-cloud-actual",
+      "id": "ojuwz8o3",
       "name": "oracle-cloud-actual",
       "tags": [
         "logos",
@@ -7624,7 +7624,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-oracle-cloud-wordmark",
+      "id": "n15e8k5v",
       "name": "oracle-cloud-wordmark",
       "tags": [
         "logos",
@@ -7643,7 +7643,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-php",
+      "id": "muhf6hvu",
       "name": "php",
       "tags": [
         "logos",
@@ -7661,7 +7661,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-prometheus",
+      "id": "hqujqs05",
       "name": "prometheus",
       "tags": [
         "logos",
@@ -7682,7 +7682,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-prometheus-full",
+      "id": "k60dng2k",
       "name": "prometheus-full",
       "tags": [
         "logos",
@@ -7704,7 +7704,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-prometheus-horizontal",
+      "id": "hbpzfkmr",
       "name": "prometheus-horizontal",
       "tags": [
         "logos",
@@ -7726,7 +7726,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-python",
+      "id": "kv3ntfau",
       "name": "python",
       "tags": [
         "logos",
@@ -7748,7 +7748,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-python-horizontal",
+      "id": "twoavjwq",
       "name": "python-horizontal",
       "tags": [
         "logos",
@@ -7771,7 +7771,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-rabbitmq",
+      "id": "g5rfqe4y",
       "name": "rabbitmq",
       "tags": [
         "logos",
@@ -7793,7 +7793,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-rabbitmq-horizontal",
+      "id": "ut4do673",
       "name": "rabbitmq-horizontal",
       "tags": [
         "logos",
@@ -7816,7 +7816,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-rancher-full",
+      "id": "c2g0lffa",
       "name": "rancher-full",
       "tags": [
         "logos",
@@ -7833,7 +7833,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-rancher-horizontal",
+      "id": "pbc2pa68",
       "name": "rancher-horizontal",
       "tags": [
         "rancher",
@@ -7851,7 +7851,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-raycast",
+      "id": "isfozdq4",
       "name": "raycast",
       "tags": [
         "logos",
@@ -7867,7 +7867,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-react",
+      "id": "2p60kppu",
       "name": "react",
       "tags": [
         "logos",
@@ -7891,7 +7891,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-redhat",
+      "id": "vgl4zug4",
       "name": "redhat",
       "tags": [
         "logos",
@@ -7907,7 +7907,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-redhat-horizontal",
+      "id": "nng5qdop",
       "name": "redhat-horizontal",
       "tags": [
         "logos",
@@ -7924,7 +7924,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-redhat-openshift",
+      "id": "kl2w46wj",
       "name": "redhat-openshift",
       "tags": [
         "logos",
@@ -7945,7 +7945,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-redis",
+      "id": "omxcdvsb",
       "name": "redis",
       "tags": [
         "logos",
@@ -7970,7 +7970,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-redis-horizontal",
+      "id": "pz2xt0xi",
       "name": "redis-horizontal",
       "tags": [
         "logos",
@@ -7997,7 +7997,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-runtime-security",
+      "id": "vmv7lt9j",
       "name": "runtime-security",
       "tags": [
         "logos",
@@ -8019,7 +8019,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-runtime-security-full",
+      "id": "zu1a322r",
       "name": "runtime-security-full",
       "tags": [
         "logos",
@@ -8042,7 +8042,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-runtime-security-full-centered",
+      "id": "kml9phu4",
       "name": "runtime-security-full-centered",
       "tags": [
         "logos",
@@ -8066,7 +8066,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-runtime-security-full-centered-dark-back",
+      "id": "z7vnlnek",
       "name": "runtime-security-full-centered-dark-back",
       "tags": [
         "logos",
@@ -8091,7 +8091,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-runtime-security-full-dark-back",
+      "id": "uimbdkbo",
       "name": "runtime-security-full-dark-back",
       "tags": [
         "logos",
@@ -8115,7 +8115,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-runtime-security-full-dark-back-mono",
+      "id": "i4gsi8le",
       "name": "runtime-security-full-dark-back-mono",
       "tags": [
         "logos",
@@ -8140,7 +8140,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-runtime-security-full-dark-back-mono-centered",
+      "id": "2k1xnbbu",
       "name": "runtime-security-full-dark-back-mono-centered",
       "tags": [
         "logos",
@@ -8166,7 +8166,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-runtime-security-full-mono",
+      "id": "kkjhwwyc",
       "name": "runtime-security-full-mono",
       "tags": [
         "logos",
@@ -8190,7 +8190,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-runtime-security-full-mono-centered",
+      "id": "qknss668",
       "name": "runtime-security-full-mono-centered",
       "tags": [
         "logos",
@@ -8215,7 +8215,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-runtime-security-horizontal",
+      "id": "iebzi1c5",
       "name": "runtime-security-horizontal",
       "tags": [
         "logos",
@@ -8238,7 +8238,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-runtime-security-horizontal-dark-back",
+      "id": "0p28jp3z",
       "name": "runtime-security-horizontal-dark-back",
       "tags": [
         "logos",
@@ -8262,7 +8262,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-runtime-security-horizontal-mono",
+      "id": "z5t01362",
       "name": "runtime-security-horizontal-mono",
       "tags": [
         "logos",
@@ -8286,7 +8286,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-runtime-security-horizontal-mono-dark-back",
+      "id": "5oh6kjp0",
       "name": "runtime-security-horizontal-mono-dark-back",
       "tags": [
         "logos",
@@ -8311,7 +8311,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-runtime-security-mono",
+      "id": "sfbcha77",
       "name": "runtime-security-mono",
       "tags": [
         "logos",
@@ -8334,7 +8334,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-runtime-security-mono-dark-back",
+      "id": "pwrzpnl6",
       "name": "runtime-security-mono-dark-back",
       "tags": [
         "logos",
@@ -8358,7 +8358,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-runtime-security-wordmark-centered",
+      "id": "k2ynfyoh",
       "name": "runtime-security-wordmark-centered",
       "tags": [
         "logos",
@@ -8382,7 +8382,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-runtime-security-wordmark-centered-dark-back",
+      "id": "c24ljkl7",
       "name": "runtime-security-wordmark-centered-dark-back",
       "tags": [
         "logos",
@@ -8407,7 +8407,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-runtime-security-wordmark-left",
+      "id": "rcg0hag2",
       "name": "runtime-security-wordmark-left",
       "tags": [
         "logos",
@@ -8431,7 +8431,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-runtime-security-wordmark-left-dark-back",
+      "id": "edfmppxk",
       "name": "runtime-security-wordmark-left-dark-back",
       "tags": [
         "logos",
@@ -8456,7 +8456,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-rust",
+      "id": "zgup63gg",
       "name": "rust",
       "tags": [
         "logos",
@@ -8472,7 +8472,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-slack",
+      "id": "y5w74f8j",
       "name": "slack",
       "tags": [
         "logos",
@@ -8488,7 +8488,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-slack-horizontal",
+      "id": "ejmqsh4s",
       "name": "slack-horizontal",
       "tags": [
         "logos",
@@ -8505,7 +8505,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-splunk",
+      "id": "6ma5fq1e",
       "name": "splunk",
       "tags": [
         "logos",
@@ -8522,7 +8522,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-terraform",
+      "id": "x3quhqnj",
       "name": "terraform",
       "tags": [
         "logos",
@@ -8540,7 +8540,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-tetragon",
+      "id": "13ttxynr",
       "name": "tetragon",
       "tags": [
         "logos",
@@ -8564,7 +8564,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-tetragon-full",
+      "id": "z3hy9c34",
       "name": "tetragon-full",
       "tags": [
         "logos",
@@ -8588,7 +8588,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-tetragon-full-dark-back",
+      "id": "67g767u9",
       "name": "tetragon-full-dark-back",
       "tags": [
         "logos",
@@ -8613,7 +8613,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-tetragon-full-dark-back-mono",
+      "id": "acd9k8i3",
       "name": "tetragon-full-dark-back-mono",
       "tags": [
         "logos",
@@ -8639,7 +8639,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-tetragon-full-mono",
+      "id": "dprxf90p",
       "name": "tetragon-full-mono",
       "tags": [
         "logos",
@@ -8664,7 +8664,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-tetragon-horizontal",
+      "id": "l22iy7vh",
       "name": "tetragon-horizontal",
       "tags": [
         "logos",
@@ -8688,7 +8688,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-tetragon-horizontal-dark-back",
+      "id": "fydpucpn",
       "name": "tetragon-horizontal-dark-back",
       "tags": [
         "logos",
@@ -8713,7 +8713,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-tetragon-horizontal-mono",
+      "id": "fea7uisi",
       "name": "tetragon-horizontal-mono",
       "tags": [
         "logos",
@@ -8738,7 +8738,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-tetragon-horizontal-mono-dark-back",
+      "id": "tmfzfrnz",
       "name": "tetragon-horizontal-mono-dark-back",
       "tags": [
         "logos",
@@ -8764,7 +8764,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-tetragon-mono",
+      "id": "mmighev1",
       "name": "tetragon-mono",
       "tags": [
         "logos",
@@ -8788,7 +8788,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-tetragon-mono-dark-back",
+      "id": "dyn5e2j6",
       "name": "tetragon-mono-dark-back",
       "tags": [
         "logos",
@@ -8813,7 +8813,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-tetragon-wordmark",
+      "id": "ejsuc928",
       "name": "tetragon-wordmark",
       "tags": [
         "logos",
@@ -8837,7 +8837,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-tetragon-wordmark-dark-back",
+      "id": "oml56hfo",
       "name": "tetragon-wordmark-dark-back",
       "tags": [
         "logos",
@@ -8862,7 +8862,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-typescript",
+      "id": "mtk0qw2f",
       "name": "typescript",
       "tags": [
         "logos",
@@ -8878,7 +8878,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-ubuntu",
+      "id": "x8eg8xxm",
       "name": "ubuntu",
       "tags": [
         "logos",
@@ -8898,7 +8898,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-ubuntu-horizontal",
+      "id": "555eu402",
       "name": "ubuntu-horizontal",
       "tags": [
         "logos",
@@ -8919,7 +8919,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-vmware",
+      "id": "jswybk06",
       "name": "vmware",
       "tags": [
         "logos",
@@ -8938,7 +8938,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-vmware-tanzu-full",
+      "id": "kfe7vj88",
       "name": "vmware-tanzu-full",
       "tags": [
         "logos",
@@ -8959,7 +8959,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-vmware-v-shpere",
+      "id": "q0vqdy1a",
       "name": "vmware-v-shpere",
       "tags": [
         "logos",
@@ -8979,7 +8979,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-windows",
+      "id": "j3hk753a",
       "name": "windows",
       "tags": [
         "logos",
@@ -8997,7 +8997,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-windows-full",
+      "id": "zn9d82k2",
       "name": "windows-full",
       "tags": [
         "logos",
@@ -9016,7 +9016,7 @@
       "visibility": "public"
     },
     {
-      "id": "logos-windows-horizontal",
+      "id": "m7cff2b2",
       "name": "windows-horizontal",
       "tags": [
         "logos",
@@ -9035,7 +9035,7 @@
       "visibility": "public"
     },
     {
-      "id": "stickers-one-small-step-for-the-cluster",
+      "id": "2j8alliv",
       "name": "one-small-step-for-the-cluster",
       "tags": [
         "stickers",
@@ -9053,7 +9053,7 @@
       "visibility": "public"
     },
     {
-      "id": "stickers-you-shall-not-pass",
+      "id": "er0ge6s2",
       "name": "you-shall-not-pass",
       "tags": [
         "stickers",
@@ -9071,7 +9071,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-api-rectangle-green",
+      "id": "m0pvpeaz",
       "name": "api-rectangle-green",
       "tags": [
         "templates",
@@ -9089,7 +9089,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-cluster-area-dashed-line-horizontal",
+      "id": "bp2dbjuw",
       "name": "cluster-area-dashed-line-horizontal",
       "tags": [
         "templates",
@@ -9107,7 +9107,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-cluster-area-dashed-line-vertical",
+      "id": "eghfmhaz",
       "name": "cluster-area-dashed-line-vertical",
       "tags": [
         "templates",
@@ -9125,7 +9125,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-cluster-area-horizontal",
+      "id": "bo2wwuor",
       "name": "cluster-area-horizontal",
       "tags": [
         "templates",
@@ -9143,7 +9143,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-cluster-area-vertical",
+      "id": "mjkae42t",
       "name": "cluster-area-vertical",
       "tags": [
         "templates",
@@ -9161,7 +9161,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-data-access-gold-rectangle",
+      "id": "imnxvp2x",
       "name": "data-access-gold-rectangle",
       "tags": [
         "templates",
@@ -9179,7 +9179,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-data-access-rectangle",
+      "id": "368dc3fq",
       "name": "data-access-rectangle",
       "tags": [
         "templates",
@@ -9197,7 +9197,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-ebpf-kernel-runtime-yellow-light-rectangle",
+      "id": "dg5yf45r",
       "name": "ebpf-kernel-runtime-yellow-light-rectangle",
       "tags": [
         "templates",
@@ -9215,7 +9215,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-ebpf-native",
+      "id": "ooeig6bk",
       "name": "ebpf-native",
       "tags": [
         "templates",
@@ -9232,7 +9232,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-ebpf-symbol-yellow-light-square",
+      "id": "y2t1dl0m",
       "name": "ebpf-symbol-yellow-light-square",
       "tags": [
         "templates",
@@ -9249,7 +9249,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-ebpf-symbol-yellow-square",
+      "id": "btk5thhl",
       "name": "ebpf-symbol-yellow-square",
       "tags": [
         "templates",
@@ -9266,7 +9266,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-ebpf-yellow-light-rectangle",
+      "id": "e0z0naow",
       "name": "ebpf-yellow-light-rectangle",
       "tags": [
         "templates",
@@ -9283,7 +9283,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-ebpf-yellow-light-rectangle-tapered",
+      "id": "n9n31amx",
       "name": "ebpf-yellow-light-rectangle-tapered",
       "tags": [
         "templates",
@@ -9300,7 +9300,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-ebpf-yellow-light-square",
+      "id": "glvqfk1y",
       "name": "ebpf-yellow-light-square",
       "tags": [
         "templates",
@@ -9317,7 +9317,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-ebpf-yellow-rectangle",
+      "id": "6cheizt0",
       "name": "ebpf-yellow-rectangle",
       "tags": [
         "templates",
@@ -9334,7 +9334,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-ebpf-yellow-rectangle-tapered",
+      "id": "56ojc3eu",
       "name": "ebpf-yellow-rectangle-tapered",
       "tags": [
         "templates",
@@ -9351,7 +9351,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-ebpf-yellow-square",
+      "id": "l5o0tg3i",
       "name": "ebpf-yellow-square",
       "tags": [
         "templates",
@@ -9368,7 +9368,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-egress-gateway-horizontal-rectangle",
+      "id": "tc1hkfle",
       "name": "egress-gateway-horizontal-rectangle",
       "tags": [
         "templates",
@@ -9387,7 +9387,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-egress-gateway-logoin-square",
+      "id": "wcx1qyhu",
       "name": "egress-gateway-logoin-square",
       "tags": [
         "templates",
@@ -9406,7 +9406,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-egress-gateway-onlylogoin-square",
+      "id": "88bch5g5",
       "name": "egress-gateway-onlylogoin-square",
       "tags": [
         "templates",
@@ -9425,7 +9425,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-egress-gateway-rectangle",
+      "id": "vp3o067s",
       "name": "egress-gateway-rectangle",
       "tags": [
         "templates",
@@ -9447,7 +9447,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-egress-gateway-square",
+      "id": "9fi9wri2",
       "name": "egress-gateway-square",
       "tags": [
         "templates",
@@ -9466,7 +9466,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-egress-gateway-wordmark-side-logoin-square",
+      "id": "jbxwpal9",
       "name": "egress-gateway-wordmark-side-logoin-square",
       "tags": [
         "templates",
@@ -9485,7 +9485,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-egress-rectangle",
+      "id": "b6wv6tvh",
       "name": "egress-rectangle",
       "tags": [
         "templates",
@@ -9507,7 +9507,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-envoy-sidecar",
+      "id": "s7k2bvxl",
       "name": "envoy-sidecar",
       "tags": [
         "templates",
@@ -9524,7 +9524,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-envoy-sidecar-free",
+      "id": "asxi8gbw",
       "name": "envoy-sidecar-free",
       "tags": [
         "templates",
@@ -9541,7 +9541,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-eth-horizontal",
+      "id": "ygd9rbph",
       "name": "eth-horizontal",
       "tags": [
         "templates",
@@ -9559,7 +9559,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-eth-rectangle",
+      "id": "bsm101ye",
       "name": "eth-rectangle",
       "tags": [
         "templates",
@@ -9577,7 +9577,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-eth0-horizontal",
+      "id": "jipdfpbj",
       "name": "eth0-horizontal",
       "tags": [
         "templates",
@@ -9595,7 +9595,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-file-access-gold-rectangle",
+      "id": "vv0n4e4h",
       "name": "file-access-gold-rectangle",
       "tags": [
         "templates",
@@ -9613,7 +9613,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-file-access-rectangle",
+      "id": "o3980qsu",
       "name": "file-access-rectangle",
       "tags": [
         "templates",
@@ -9631,7 +9631,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-http-dns-tls-gold-rectangle",
+      "id": "m6mdxj4q",
       "name": "http-dns-tls-gold-rectangle",
       "tags": [
         "templates",
@@ -9649,7 +9649,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-http-dns-tls-rectangle",
+      "id": "3918xlr5",
       "name": "http-dns-tls-rectangle",
       "tags": [
         "templates",
@@ -9667,7 +9667,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-ingress-rectangle",
+      "id": "k58fdmmz",
       "name": "ingress-rectangle",
       "tags": [
         "templates",
@@ -9689,7 +9689,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-k8s-app-empty",
+      "id": "c1h1gxjk",
       "name": "k8s-app-empty",
       "tags": [
         "templates",
@@ -9707,7 +9707,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-k8s-app-rectangle",
+      "id": "6cwaubll",
       "name": "k8s-app-rectangle",
       "tags": [
         "templates",
@@ -9725,7 +9725,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-k8s-app1-ip",
+      "id": "lyoxak2y",
       "name": "k8s-app1-ip",
       "tags": [
         "templates",
@@ -9742,7 +9742,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-k8s-app2-ip",
+      "id": "u8o2pkt8",
       "name": "k8s-app2-ip",
       "tags": [
         "templates",
@@ -9759,7 +9759,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-k8s-app3-ip",
+      "id": "ten7ykao",
       "name": "k8s-app3-ip",
       "tags": [
         "templates",
@@ -9776,7 +9776,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-kubernetes-pod-icon",
+      "id": "832lrgd1",
       "name": "kubernetes-pod-icon",
       "tags": [
         "templates",
@@ -9793,7 +9793,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-kubernetes-rectangle",
+      "id": "o5j6pf2a",
       "name": "kubernetes-rectangle",
       "tags": [
         "templates",
@@ -9810,7 +9810,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-kubernetes-svc-icon",
+      "id": "xww38da8",
       "name": "kubernetes-svc-icon",
       "tags": [
         "templates",
@@ -9827,7 +9827,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-laptop-curl-http-foo-command",
+      "id": "2fikko21",
       "name": "laptop-curl-http-foo-command",
       "tags": [
         "templates",
@@ -9844,7 +9844,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-linux-kernel-horizontal-big",
+      "id": "eviw84p0",
       "name": "linux-kernel-horizontal-big",
       "tags": [
         "templates",
@@ -9861,7 +9861,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-linux-kernel-horizontal-small",
+      "id": "ttl6apvl",
       "name": "linux-kernel-horizontal-small",
       "tags": [
         "templates",
@@ -9878,7 +9878,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-linux-kernel-vertical",
+      "id": "nols3xrq",
       "name": "linux-kernel-vertical",
       "tags": [
         "templates",
@@ -9895,7 +9895,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-load-balancer-general-square",
+      "id": "y4u7vzsz",
       "name": "load-balancer-general-square",
       "tags": [
         "templates",
@@ -9912,7 +9912,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-load-balancer-horizontal-rectangle",
+      "id": "jecozbzf",
       "name": "load-balancer-horizontal-rectangle",
       "tags": [
         "templates",
@@ -9929,7 +9929,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-load-balancer-logoin-square",
+      "id": "p695v9fu",
       "name": "load-balancer-logoin-square",
       "tags": [
         "templates",
@@ -9946,7 +9946,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-load-balancer-onlylogoin-square",
+      "id": "lrzz13dm",
       "name": "load-balancer-onlylogoin-square",
       "tags": [
         "templates",
@@ -9963,7 +9963,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-load-balancer-rectangle",
+      "id": "rson9fd8",
       "name": "load-balancer-rectangle",
       "tags": [
         "templates",
@@ -9985,7 +9985,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-load-balancer-square",
+      "id": "cq0jkq60",
       "name": "load-balancer-square",
       "tags": [
         "templates",
@@ -10004,7 +10004,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-load-balancer-wordmark-side-logoin-square",
+      "id": "alzgl87x",
       "name": "load-balancer-wordmark-side-logoin-square",
       "tags": [
         "templates",
@@ -10023,7 +10023,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-mesh-networking-horizontal-rectangle",
+      "id": "j8273s6f",
       "name": "mesh-networking-horizontal-rectangle",
       "tags": [
         "templates",
@@ -10042,7 +10042,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-mesh-networking-logoin-square",
+      "id": "u6kov1wt",
       "name": "mesh-networking-logoin-square",
       "tags": [
         "templates",
@@ -10061,7 +10061,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-mesh-networking-onlylogoin-square",
+      "id": "l0inh3ab",
       "name": "mesh-networking-onlylogoin-square",
       "tags": [
         "templates",
@@ -10080,7 +10080,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-mesh-networking-rectangle",
+      "id": "uqaqcwcc",
       "name": "mesh-networking-rectangle",
       "tags": [
         "templates",
@@ -10102,7 +10102,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-mesh-networking-square",
+      "id": "9o19rvom",
       "name": "mesh-networking-square",
       "tags": [
         "templates",
@@ -10121,7 +10121,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-mesh-networking-wordmark-side-logoin-square",
+      "id": "fxurm0og",
       "name": "mesh-networking-wordmark-side-logoin-square",
       "tags": [
         "templates",
@@ -10140,7 +10140,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-metrics-events-logs-traces-logos",
+      "id": "ffpzdm2m",
       "name": "metrics-events-logs-traces-logos",
       "tags": [
         "templates",
@@ -10157,7 +10157,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-namespaces-group-title",
+      "id": "0ykq3o52",
       "name": "namespaces-group-title",
       "tags": [
         "templates",
@@ -10174,7 +10174,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-network-group-title",
+      "id": "dj3j4pa1",
       "name": "network-group-title",
       "tags": [
         "templates",
@@ -10191,7 +10191,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-networking-for-kubernetes-horizontal-rectangle",
+      "id": "zeuolchs",
       "name": "networking-for-kubernetes-horizontal-rectangle",
       "tags": [
         "templates",
@@ -10210,7 +10210,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-networking-for-kubernetes-logoin-square",
+      "id": "4fj51qbp",
       "name": "networking-for-kubernetes-logoin-square",
       "tags": [
         "templates",
@@ -10229,7 +10229,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-networking-for-kubernetes-onlylogoin-square",
+      "id": "yd86rx30",
       "name": "networking-for-kubernetes-onlylogoin-square",
       "tags": [
         "templates",
@@ -10248,7 +10248,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-networking-for-kubernetes-rectangle",
+      "id": "a0pxev0n",
       "name": "networking-for-kubernetes-rectangle",
       "tags": [
         "templates",
@@ -10270,7 +10270,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-networking-for-kubernetes-rectangle-horizontal-illustrated",
+      "id": "dsy7lsb0",
       "name": "networking-for-kubernetes-rectangle-horizontal-illustrated",
       "tags": [
         "templates",
@@ -10292,7 +10292,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-networking-for-kubernetes-rectangle-horizontal-illustrated-tapered",
+      "id": "bvs8k897",
       "name": "networking-for-kubernetes-rectangle-horizontal-illustrated-tapered",
       "tags": [
         "templates",
@@ -10314,7 +10314,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-networking-for-kubernetes-square",
+      "id": "214mqvmx",
       "name": "networking-for-kubernetes-square",
       "tags": [
         "templates",
@@ -10336,7 +10336,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-networking-for-kubernetes-wordmark-side-logoin-square",
+      "id": "tlea4ev9",
       "name": "networking-for-kubernetes-wordmark-side-logoin-square",
       "tags": [
         "templates",
@@ -10358,7 +10358,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-node-area-horizontal",
+      "id": "i5e04es6",
       "name": "node-area-horizontal",
       "tags": [
         "templates",
@@ -10375,7 +10375,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-node-area-vertical",
+      "id": "leo2x69b",
       "name": "node-area-vertical",
       "tags": [
         "templates",
@@ -10392,7 +10392,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-note-area-rectangle",
+      "id": "ukj8bm1p",
       "name": "note-area-rectangle",
       "tags": [
         "templates",
@@ -10409,7 +10409,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-note-area-square",
+      "id": "8fuxlcc7",
       "name": "note-area-square",
       "tags": [
         "templates",
@@ -10426,7 +10426,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-ns-escapes-gold-rectangle",
+      "id": "u00f1esw",
       "name": "ns-escapes-gold-rectangle",
       "tags": [
         "templates",
@@ -10443,7 +10443,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-ns-escapes-priv-escalations-gold-group-rectangle",
+      "id": "p8cjull0",
       "name": "ns-escapes-priv-escalations-gold-group-rectangle",
       "tags": [
         "templates",
@@ -10460,7 +10460,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-ns-escapes-priv-escalations-group-rectangle",
+      "id": "ui2adlrj",
       "name": "ns-escapes-priv-escalations-group-rectangle",
       "tags": [
         "templates",
@@ -10477,7 +10477,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-ns-escapes-rectangle",
+      "id": "0vk59em6",
       "name": "ns-escapes-rectangle",
       "tags": [
         "templates",
@@ -10494,7 +10494,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-pod-k8s-blue-container-rectangle",
+      "id": "7a8dnwcf",
       "name": "pod-k8s-blue-container-rectangle",
       "tags": [
         "templates",
@@ -10511,7 +10511,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-pod-k8s-go-app-rectangle",
+      "id": "jau5xzn9",
       "name": "pod-k8s-go-app-rectangle",
       "tags": [
         "templates",
@@ -10528,7 +10528,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-pod-k8s-python-app-rectangle",
+      "id": "u81tfzju",
       "name": "pod-k8s-python-app-rectangle",
       "tags": [
         "templates",
@@ -10545,7 +10545,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-pod-simple-blue-k8s-rectangle",
+      "id": "96kx6qlp",
       "name": "pod-simple-blue-k8s-rectangle",
       "tags": [
         "templates",
@@ -10562,7 +10562,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-pod-simple-rectangle",
+      "id": "j13o5jjh",
       "name": "pod-simple-rectangle",
       "tags": [
         "templates",
@@ -10579,7 +10579,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-pod-simple-rectangle-array",
+      "id": "1oi9guwk",
       "name": "pod-simple-rectangle-array",
       "tags": [
         "templates",
@@ -10596,7 +10596,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-pods-cluster-k8s-nfk-inside-array",
+      "id": "9oeluy55",
       "name": "pods-cluster-k8s-nfk-inside-array",
       "tags": [
         "templates",
@@ -10613,7 +10613,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-pods-namespace-array",
+      "id": "ccigde6c",
       "name": "pods-namespace-array",
       "tags": [
         "templates",
@@ -10630,7 +10630,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-priv-escalations-gold-rectangle",
+      "id": "jgru4vfo",
       "name": "priv-escalations-gold-rectangle",
       "tags": [
         "templates",
@@ -10647,7 +10647,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-priv-escalations-rectangle",
+      "id": "3gi3n7i3",
       "name": "priv-escalations-rectangle",
       "tags": [
         "templates",
@@ -10664,7 +10664,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-process-execution-gold-rectangle",
+      "id": "vl5s1c8k",
       "name": "process-execution-gold-rectangle",
       "tags": [
         "templates",
@@ -10681,7 +10681,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-process-execution-rectangle",
+      "id": "3uafgrrs",
       "name": "process-execution-rectangle",
       "tags": [
         "templates",
@@ -10698,7 +10698,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-process-execution-syscall-activity-gold-group-rectangle",
+      "id": "qe5rdoq0",
       "name": "process-execution-syscall-activity-gold-group-rectangle",
       "tags": [
         "templates",
@@ -10715,7 +10715,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-process-execution-syscall-activity-group-rectangle",
+      "id": "7mo0qbrt",
       "name": "process-execution-syscall-activity-group-rectangle",
       "tags": [
         "templates",
@@ -10732,7 +10732,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-runtime-security-agent-rectangle",
+      "id": "si6kngbx",
       "name": "runtime-security-agent-rectangle",
       "tags": [
         "templates",
@@ -10749,7 +10749,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-runtime-security-code-exec-rectangle",
+      "id": "f01h885h",
       "name": "runtime-security-code-exec-rectangle",
       "tags": [
         "templates",
@@ -10766,7 +10766,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-runtime-security-features-rectangle-yellow",
+      "id": "m8bx8xxo",
       "name": "runtime-security-features-rectangle-yellow",
       "tags": [
         "templates",
@@ -10783,7 +10783,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-runtime-security-func-calls-rectangle",
+      "id": "qvunifzx",
       "name": "runtime-security-func-calls-rectangle",
       "tags": [
         "templates",
@@ -10800,7 +10800,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-runtime-security-horizontal-rectangle",
+      "id": "99ey9eox",
       "name": "runtime-security-horizontal-rectangle",
       "tags": [
         "templates",
@@ -10822,7 +10822,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-runtime-security-logoin-square",
+      "id": "w9iywafd",
       "name": "runtime-security-logoin-square",
       "tags": [
         "templates",
@@ -10844,7 +10844,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-runtime-security-onlylogoin-square",
+      "id": "77kcznm7",
       "name": "runtime-security-onlylogoin-square",
       "tags": [
         "templates",
@@ -10866,7 +10866,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-runtime-security-rectangle",
+      "id": "487lzzd8",
       "name": "runtime-security-rectangle",
       "tags": [
         "templates",
@@ -10888,7 +10888,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-runtime-security-square",
+      "id": "dt4wyi1n",
       "name": "runtime-security-square",
       "tags": [
         "templates",
@@ -10910,7 +10910,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-runtime-security-wordmark-side-logoin-square",
+      "id": "768ankn6",
       "name": "runtime-security-wordmark-side-logoin-square",
       "tags": [
         "templates",
@@ -10932,7 +10932,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-seq-attack-gold-rectangle",
+      "id": "b2iilejg",
       "name": "seq-attack-gold-rectangle",
       "tags": [
         "templates",
@@ -10949,7 +10949,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-seq-attack-rectangle",
+      "id": "bp3rqmz1",
       "name": "seq-attack-rectangle",
       "tags": [
         "templates",
@@ -10966,7 +10966,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-storage-group-title",
+      "id": "tlyqju4d",
       "name": "storage-group-title",
       "tags": [
         "templates",
@@ -10983,7 +10983,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-syscall-activity-gold-rectangle",
+      "id": "uibxoa9i",
       "name": "syscall-activity-gold-rectangle",
       "tags": [
         "templates",
@@ -11000,7 +11000,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-syscall-activity-rectangle",
+      "id": "g0nuwcy2",
       "name": "syscall-activity-rectangle",
       "tags": [
         "templates",
@@ -11017,7 +11017,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-system-calls-group-title",
+      "id": "ei1i1qrs",
       "name": "system-calls-group-title",
       "tags": [
         "templates",
@@ -11034,7 +11034,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-tcp-ip-group-title",
+      "id": "0nwkghfs",
       "name": "tcp-ip-group-title",
       "tags": [
         "templates",
@@ -11051,7 +11051,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-ui-rectangle-green",
+      "id": "3h5z4dwr",
       "name": "ui-rectangle-green",
       "tags": [
         "templates",
@@ -11068,7 +11068,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-vfs-group-title",
+      "id": "kq2dkz1o",
       "name": "vfs-group-title",
       "tags": [
         "templates",
@@ -11085,7 +11085,7 @@
       "visibility": "public"
     },
     {
-      "id": "templates-vmware-cloud",
+      "id": "thvvgm9i",
       "name": "vmware-cloud",
       "tags": [
         "templates",

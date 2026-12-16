@@ -62,7 +62,7 @@ https://raw.githubusercontent.com/vadim-ux/team-graphics-library-official/main/.
   "categories": ["diagrams", "ebees", "icons", "illustrations", "logos", "stickers", "templates"],
   "assets": [
     {
-      "id": "logos-docker",
+      "id": "la1gymiq",
       "name": "docker",
       "tags": ["logos", "docker"],
       "category": "logos",
@@ -80,7 +80,7 @@ https://raw.githubusercontent.com/vadim-ux/team-graphics-library-official/main/.
 
 | Field | Description |
 |---|---|
-| `id` | `<category>-<name>` |
+| `id` | Permanent unique ID (8 chars, `a-z0-9`). Never changes when an asset is renamed or moved — use it as a stable key |
 | `name` | File name without extension |
 | `category` | One of `categories` |
 | `tags` | Search keywords |
