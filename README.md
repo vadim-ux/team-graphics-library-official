@@ -1,86 +1,104 @@
 # 🎨 Team Graphics Library
 
-A curated collection of logos, icons, and graphics for our team projects. All assets are automatically exported from Figma in both PNG and SVG formats, optimized for web and app usage.
+A curated collection of logos, icons, and graphics for our team projects. Assets are exported from the team's internal Figma as PNG (all assets) and SVG (where a vector version exists).
 
 ## 📁 Repository Structure
 
 ```
-📦 team-graphics-library
-├── 📊 diagrams/                        # Charts, flowcharts, and data visualizations
-├── 🐝 ebees/                           # All versions of eBee mascot
-├── ⤴️ figma-plugins/github-exporter/   # Figma plugin source files
-├── ❤️ icons/                           # UI icons and symbols
-├── 🎨 illustrations/                   # Custom illustrations and artwork
-├── 🍏 logos/                           # Brand logos and marks
-├── 📌 stickers/                        # Fun stickers and decorative elements
-├── 📄 templates/                       # Design templates and layouts
-└── 📋 metadata.json                    # Asset database with URLs and metadata
+📦 team-graphics-library-official
+├── 📊 diagrams/        # Charts, flowcharts, and data visualizations
+├── 🐝 ebees/           # All versions of eBee mascot
+├── ❤️ icons/           # UI icons and symbols
+├── 🎨 illustrations/   # Custom illustrations and artwork
+├── 🍏 logos/           # Brand logos and marks
+├── 📌 stickers/        # Fun stickers and decorative elements
+├── 📄 templates/       # Design templates and layouts
+├── 🖼️ .thumbnails/     # 256×256 PNG previews of every asset
+└── 📋 metadata.json    # Asset index
 ```
 
 ## 🚀 Quick Access
 
+- **Website**: [team-graphics.netlify.app](https://team-graphics.netlify.app/) — search, preview, copy SVG, download
+- **Raycast**: [team-graphics-raycast-extension](https://github.com/vadim-ux/team-graphics-raycast-extension) — search PNG and copy SVG without leaving the keyboard
+
 ### For Developers
 ```javascript
-// Fetch all assets
-const response = await fetch('https://raw.githubusercontent.com/vadim-ux/team-graphics-library-official/main/metadata.json');
-const library = await response.json();
+const BASE = 'https://raw.githubusercontent.com/vadim-ux/team-graphics-library-official/main';
 
-// Filter assets with SVG versions
+const library = await (await fetch(`${BASE}/metadata.json`)).json();
+
+// Assets with a vector version
 const svgAssets = library.assets.filter(asset => asset.hasSvg);
-```
 
-### For Designers
-- **Figma Source**: [Assets Store](https://www.figma.com/design/NNbW3imWZzRACyk94N6DZa/Assets-store?node-id=0-1&t=bbIVH6ODTVgoN69X-1) (Internal)
-- **Export Tool**: Custom Figma Plugin with PNG + SVG support
-- **Auto-sync**: ✅ Enabled
+// Build file URLs from paths
+const asset = library.assets[0];
+const png = `${BASE}/${asset.pngpath}`;
+const thumbnail = `${BASE}/${asset.thumbnailPath}`;
+const svg = asset.hasSvg ? `${BASE}/${asset.svgpath}` : null;
+```
 
 ## 🔧 Usage Examples
 
 ### Direct Image URLs
 ```
-# PNG versions (all assets)
+# PNG (all assets)
 https://raw.githubusercontent.com/vadim-ux/team-graphics-library-official/main/logos/docker.png
-https://raw.githubusercontent.com/vadim-ux/team-graphics-library-official/main/icons/search.png
 
-# SVG versions (select assets)
+# SVG (assets with "hasSvg": true)
 https://raw.githubusercontent.com/vadim-ux/team-graphics-library-official/main/logos/docker.svg
-https://raw.githubusercontent.com/vadim-ux/team-graphics-library-official/main/icons/search.svg
+
+# Thumbnail (all assets)
+https://raw.githubusercontent.com/vadim-ux/team-graphics-library-official/main/.thumbnails/logos/docker-thumbnail.png
 ```
 
-### Metadata API
+### metadata.json
 ```json
 {
   "name": "Team Graphics Library",
   "version": "1.0.0",
-  "totalAssets": 450,
+  "updated": "2026-12-16",
+  "totalAssets": 571,
   "categories": ["diagrams", "ebees", "icons", "illustrations", "logos", "stickers", "templates"],
   "assets": [
     {
       "id": "logos-docker",
       "name": "docker",
+      "tags": ["logos", "docker"],
       "category": "logos",
-      "url": "https://raw.githubusercontent.com/.../logos/docker.png",
-      "hasSvg": true,
-      "svgUrl": "https://raw.githubusercontent.com/.../logos/docker.svg",
       "size": "1024x1024",
-      "lastUpdated": "2025-06-13"
+      "lastUpdated": "2025-07-05",
+      "hasSvg": true,
+      "pngpath": "logos/docker.png",
+      "svgpath": "logos/docker.svg",
+      "thumbnailPath": ".thumbnails/logos/docker-thumbnail.png",
+      "visibility": "public"
     }
   ]
 }
 ```
 
-## 📱 Integrations
+| Field | Description |
+|---|---|
+| `id` | `<category>-<name>` |
+| `name` | File name without extension |
+| `category` | One of `categories` |
+| `tags` | Search keywords |
+| `size` | PNG size in pixels |
+| `lastUpdated` | Date the asset was last exported |
+| `hasSvg` | Whether an SVG version exists (always present) |
+| `pngpath` | `<category>/<name>.png` |
+| `svgpath` | `<category>/<name>.svg` — only when `hasSvg` is `true` |
+| `thumbnailPath` | `.thumbnails/<category>/<name>-thumbnail.png` |
+| `visibility` | Always `public` in this repo |
 
-- **[Raycast PNG Extension](https://github.com/vadim-ux/team-graphics-raycast-extension)** - Search and access PNG assets
-- **[Raycast SVG Extension](https://github.com/vadim-ux/team-svg-raycast-extension)** - Search and copy SVG code instantly
-- **Figma Plugin** - Auto-export from design files in both formats
-- **Web Apps** - Direct API access via metadata.json
+Paths are relative to the repository root.
 
 ## 🎯 Asset Guidelines
 
 ### Naming Convention
+Assets are named `category / asset-name` in Figma, which maps to `category/asset-name.png` in this repo:
 ```
-Category / Asset Name
 ├── diagrams / user-flow
 ├── ebees / happy-version
 ├── icons / search
@@ -90,74 +108,30 @@ Category / Asset Name
 └── templates / email-header
 ```
 
-### Export Specifications
-
-#### PNG Format
-- **Resolution**: 1024x1024px (max dimension)
-- **Format**: PNG with transparency
-- **Optimization**: Web-ready
-- **Use cases**: Presentations, social media, raster graphics tools
-
-#### SVG Format
-- **Format**: Scalable Vector Graphics
-- **Optimization**: Clean, minimal code
-- **Use cases**: Web development, vector editing, high-resolution displays
-- **Availability**: Select assets (marked with `"hasSvg": true`)
-
-## 🔄 Workflow
-
-### For PNG Assets (All Graphics)
-1. **Design** → Create/update assets in Figma
-2. **Export PNG** → Use "Export PNG to GitHub" in Figma plugin
-3. **Deploy** → PNG assets automatically available via URLs
-4. **Access** → Use Raycast PNG extension or direct API calls
-
-### For SVG Assets (Vector Graphics)
-1. **Design** → Ensure vector-based artwork in Figma
-2. **Export PNG** → First export PNG version (required)
-3. **Export SVG** → Use "Export SVG to GitHub" in Figma plugin  
-4. **Deploy** → SVG assets available alongside PNG versions
-5. **Access** → Use Raycast SVG extension for instant code copying
-
-## 📊 Stats
-
-- **Total Assets**: Auto-updated via metadata.json
-- **PNG Assets**: All graphics (100% coverage)
-- **SVG Assets**: Select vector graphics (growing library)
-- **Categories**: 7 organized categories
-- **Last Updated**: Auto-updated via export tool
-- **Maintained by**: Design Team
-
-## 🤝 Contributing
-
-### Adding New Assets
-1. Add/update assets in the main Figma file using proper naming: `category / asset-name`
-2. Use the export plugin "Export PNG to GitHub" to create the base asset
-3. Optionally use "Export SVG to GitHub" for vector versions
-4. Assets will be automatically available in the repository
-
 ### Valid Categories
 - `diagrams` - Charts, flowcharts, data visualizations
-- `ebees` - eBee mascot variations  
+- `ebees` - eBee mascot variations
 - `icons` - UI icons and symbols
 - `illustrations` - Custom artwork and illustrations
 - `logos` - Brand logos and marks
 - `stickers` - Decorative elements and fun graphics
 - `templates` - Design templates and layouts
 
-## 🛠️ Technical Details
+### Formats
 
-### File Structure
-```
-category/
-├── asset-name.png    # PNG version (always present)
-└── asset-name.svg    # SVG version (optional)
-```
+#### PNG — every asset
+- **Resolution**: 1024px on the longest side
+- **Format**: PNG with transparency
+- **Use cases**: Presentations, social media, raster graphics tools
 
-### API Endpoints
-- **All Assets**: `metadata.json`
-- **PNG Access**: `{category}/{asset-name}.png`
-- **SVG Access**: `{category}/{asset-name}.svg` (if `hasSvg: true`)
+#### SVG — where a vector version exists
+- **Format**: Scalable Vector Graphics
+- **Use cases**: Web development, vector editing, high-resolution displays
+- **Availability**: Marked with `"hasSvg": true`
+
+#### Thumbnails — every asset
+- **Resolution**: 256×256 PNG
+- **Use cases**: Previews in search results and grids
 
 ---
 
