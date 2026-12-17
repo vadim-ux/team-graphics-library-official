@@ -1,7 +1,7 @@
 {
   "name": "Team Graphics Library",
   "version": "1.0.0",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "totalAssets": 571,
   "categories": [
     "diagrams",
@@ -8960,22 +8960,21 @@
     },
     {
       "id": "q0vqdy1a",
-      "name": "vmware-v-shpere",
+      "name": "vmware-vsphere",
       "tags": [
         "logos",
         "vmware",
         "cloud",
         "enterprise",
-        "vmware",
-        "v-shpere"
+        "vsphere"
       ],
       "category": "logos",
       "size": "1024x1024",
       "lastUpdated": "2025-07-08",
       "hasSvg": true,
-      "pngpath": "logos/vmware-v-shpere.png",
-      "svgpath": "logos/vmware-v-shpere.svg",
-      "thumbnailPath": ".thumbnails/logos/vmware-v-shpere-thumbnail.png",
+      "pngpath": "logos/vmware-vsphere.png",
+      "svgpath": "logos/vmware-vsphere.svg",
+      "thumbnailPath": ".thumbnails/logos/vmware-vsphere-thumbnail.png",
       "visibility": "public"
     },
     {
